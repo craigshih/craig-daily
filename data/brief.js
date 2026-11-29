@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "dayType": "OPEN",
-  "headline": "Craig，今天無行程，輕鬆閱讀市場精選，保持好奇心",
+  "headline": "Craig，今天沒行程，抓緊閱讀市場文章，讓腦袋充電！",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽今天的市場文章，挑出最有啟發的兩篇"
+      "text": "先喝杯咖啡，快速瀏覽 0、3、10 三篇文章的摘要，找出今天最關心的議題。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "深入閱讀挑選的文章，思考如何應用於你的研究或課題"
+      "text": "挑選一篇最有啟發的深入閱讀，做筆記，思考如何應用在你的研究。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，寫下關鍵觀點，為明天的學習做好準備"
+      "text": "整理筆記，寫下兩三個可行的想法，作為明天的靈感來源。"
     }
   ],
   "needs": [],
@@ -45,20 +45,20 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "為什麼貨幣供給增加，比特幣卻下跌？比特幣和總體經濟脫鉤嗎？ – fidelity報告閱讀心得",
-          "text": "第 0 篇探討貨幣供給與比特幣關係，能啟發你對加密資產宏觀經濟的思考（{src}）",
+          "title": "比特幣納入資產配置會如何？比特幣報酬厚尾效應有什麼影響？ – Grayscale報告閱讀心得筆記",
+          "text": "0：比特幣資產配置與厚尾效應，直接關聯你的金融模型研究。（{src}）",
           "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xaDlVRmRaM0ZfbDNoaHRYTEtKZVhqLWVFV0pPYmozZGVuc3FlYW9ySkdNWnNwX2Z2UFRKX2lxdUJ0WmhoeDBwMmltTUx4d3NkRWY3TzMyVVhfdUY4YmVWQjZHSGJ2WkJORWZsaw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wcTIxdXA1WUxJTUZEUU1FbnZfT2tsNTBMeWRLdWRIUEJmTHMzTWEtdmpvenN3SFRPWEFnajM2QXpfbnBaZGJuSHVDU2NoUUc2djNRLV90aS1saXl6NkxfQ3ZB?oc=5"
         },
         {
-          "title": "【展望 2027 系列四】黃仁勳回來了，AI 估值回得去嗎？2027 年供應鏈深度分析",
-          "text": "第 3 篇分析黃仁勳回歸與 AI 估值，提供 2027 年供應鏈與產業趨勢的深度洞見（{src}）",
+          "title": "【MM一週盤前】黃仁勳回歸、關稅再起、PCE 超預期，本週關注美國非農就業！",
+          "text": "3：美國非農與宏觀指標，提供宏觀經濟背景，對課題的經濟環境分析有幫助。（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZVFHV25lVi1sQkp4LTJhWXJzYktXWVJwejZWaEJ4TWlNWi12ZU9CcUpWSlcwdTU4Q0swaVpYTGRnU1Q5YWdLNW5MeGRJRHJEZUt5a1JRS2lUTlV3RFRBd0F1TzVRa3Yxd09OUUNibjV4SW5rSmU2TWFkY19OX1pWTU5TdlBMTHRSdTFmbWs4blB1R1gxWENqZDlWUWY2ZFZYU1AxMzZ3Zm9mSGVZVlkyTVN5a0RKTkRZSkpsSnNQU1VDS0J1MFNldkFnQXFLN2hvX0l4U2l5RGg4cEp2ZFlmTTBiNE14RXpCZ3dINXg2cw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcHBneHpSXzA1TU1QUUhoaU1wTzhUcFU2c2J1YjdfSGxHS2lwbkVqRUF5ejBTb0ljTVhnU1M1T3JaMDRoeFdFWWJGVXhDNnR4SFdja1JIOEtrNU4tdkV2VTNXOGtOT3VDUTlLUkx0cl9jSG9Yd1VlaXJkSno4WHRZQktUelN1TkI4SXdKLUtRS1BGdjVCMkhoZXY0QWNXUzhhTG5JaEpWY2hOSUFPUDR3YVRkZVpHblRKMWhpS3h2R3BGUmFtMGphYlFVbFZyQUdiZG5BNWxXeHl3OFh0aW5iazFXaXlSbzlFLUNLdA?oc=5"
         },
         {
-          "title": "生成式 AI 正為明星公司帶來更大優勢",
-          "text": "第 9 篇說明生成式 AI 如何為明星公司創造競爭優勢，與你的 AI 研究方向高度相關（{src}）",
+          "title": "生成式AI讓明星企業更具競爭優勢",
+          "text": "10：生成式 AI 提升明星企業競爭力，啟發你在 AI 與產業結合的論文方向。（{src}）",
           "srcLabel": "Harvard Business Review",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVhOS3M5N2w0TUMxeVQ1cmkwX1JKSzQxck94YWpYVGVBSGFIeU41M1pMaG9SQmlDdGk4NjN1eUtXSXE1M3NyQzF2bmdjRmVqbE1jUkI3U21DNFhkUjlJUHNfa3RQSjhEb2xnR2ZyLUc2YVpJQ3pQS20yQmZXTE5GenVCaUF0SEk?oc=5"
         },
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "02:05"
+  "updated": "02:35"
 };
