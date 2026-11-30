@@ -20,9 +20,6 @@ concurrency:
 jobs:
   apply:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -48,5 +45,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
+  # 部署放在另一個 job，避免剛上傳就部署時 GitHub 還查不到檔案（No artifacts named "github-pages"）
+  deploy:
+    needs: apply
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4

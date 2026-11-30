@@ -18,9 +18,8 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -54,6 +53,15 @@ jobs:
         if: steps.commit.outputs.changed == 'true'
         with:
           path: .
+
+  # 部署放在另一個 job，避免剛上傳就部署時 GitHub 還查不到檔案（No artifacts named "github-pages"）
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
-        if: steps.commit.outputs.changed == 'true'
         uses: actions/deploy-pages@v4
