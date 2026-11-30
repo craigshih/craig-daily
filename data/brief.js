@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "dayType": "OPEN",
-  "headline": "Craig，今天沒行程，抓緊閱讀市場文章，讓腦袋充電！",
+  "headline": "Craig，今天沒事，放輕鬆但別忘了關注比特幣與AI動向",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "先喝杯咖啡，快速瀏覽 0、3、10 三篇文章的摘要，找出今天最關心的議題。"
+      "text": "喝杯咖啡，快速瀏覽今天的市場要點，保持資訊新鮮度。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "挑選一篇最有啟發的深入閱讀，做筆記，思考如何應用在你的研究。"
+      "text": "稍作休息，散步或伸展，讓腦袋保持清晰。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，寫下兩三個可行的想法，作為明天的靈感來源。"
+      "text": "整理筆記，為明天的研究或課業做好準備。"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "比特幣納入資產配置會如何？比特幣報酬厚尾效應有什麼影響？ – Grayscale報告閱讀心得筆記",
-          "text": "0：比特幣資產配置與厚尾效應，直接關聯你的金融模型研究。（{src}）",
+          "title": "比特幣區塊鏈有可能被少數機構控制嗎？ – Fidelity 報告閱讀筆記",
+          "text": "比特幣區塊鏈報告提供最新機構動向，對你的金融科技研究有直接參考價值。（{src}）",
           "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wcTIxdXA1WUxJTUZEUU1FbnZfT2tsNTBMeWRLdWRIUEJmTHMzTWEtdmpvenN3SFRPWEFnajM2QXpfbnBaZGJuSHVDU2NoUUc2djNRLV90aS1saXl6NkxfQ3ZB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFUTFiaXF0Y2FXUHlDeENTR2hha1RmdkIydC0taVhuNlktOE5iWHZNN3JMWjJ0SVkybU1saGZRRUtRTGZLMkdvVkxsM0NTTFBvZTZab0s4V3ZxY3pTS2p6cjRIUEZJdw?oc=5"
         },
         {
-          "title": "【MM一週盤前】黃仁勳回歸、關稅再起、PCE 超預期，本週關注美國非農就業！",
-          "text": "3：美國非農與宏觀指標，提供宏觀經濟背景，對課題的經濟環境分析有幫助。（{src}）",
+          "title": "【MM 一週盤前】黃仁勳回歸、關稅再起、PCE 超預期，本週關注美國非農就業！",
+          "text": "MM 一週盤前概覽美國經濟指標，幫助你把握宏觀環境與課題選題。（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcHBneHpSXzA1TU1QUUhoaU1wTzhUcFU2c2J1YjdfSGxHS2lwbkVqRUF5ejBTb0ljTVhnU1M1T3JaMDRoeFdFWWJGVXhDNnR4SFdja1JIOEtrNU4tdkV2VTNXOGtOT3VDUTlLUkx0cl9jSG9Yd1VlaXJkSno4WHRZQktUelN1TkI4SXdKLUtRS1BGdjVCMkhoZXY0QWNXUzhhTG5JaEpWY2hOSUFPUDR3YVRkZVpHblRKMWhpS3h2R3BGUmFtMGphYlFVbFZyQUdiZG5BNWxXeHl3OFh0aW5iazFXaXlSbzlFLUNLdA?oc=5"
         },
         {
-          "title": "生成式AI讓明星企業更具競爭優勢",
-          "text": "10：生成式 AI 提升明星企業競爭力，啟發你在 AI 與產業結合的論文方向。（{src}）",
+          "title": "避免困難對話的成本",
+          "text": "Harvard Business Review 的對話成本文章，提供管理與溝通技巧，對未來職場與研究都有幫助。（{src}）",
           "srcLabel": "Harvard Business Review",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVhOS3M5N2w0TUMxeVQ1cmkwX1JKSzQxck94YWpYVGVBSGFIeU41M1pMaG9SQmlDdGk4NjN1eUtXSXE1M3NyQzF2bmdjRmVqbE1jUkI3U21DNFhkUjlJUHNfa3RQSjhEb2xnR2ZyLUc2YVpJQ3pQS20yQmZXTE5GenVCaUF0SEk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5R2JzTEY3Tm1lcERiRXhXa19CZG9pbWRsV3lEQ0xoSUN2RXlUbWpkVlFCYUhNVkVSeFJ5Yzc1dVJaUl9ieERLTW53cDVSUFVLQzdEZ2FRM0RweGl6WDlIcWQ2VENPWmhoaUFMcVp5cFZEbm9MRnEzYzdYVHo?oc=5"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "02:35"
+  "updated": "07:15"
 };
