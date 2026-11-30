@@ -207,7 +207,7 @@
     const banner = {
       locked: `<div class="cal-banner"><span>🔒 這是私人行事曆，行程都加密了。用你的裝置解鎖後就能看到和新增行程。</span><button class="btn" data-unlock>🔑 解鎖</button></div>`,
       nokey: `<div class="cal-banner"><span>這把金鑰打不開行事曆（可能換過金鑰）。在之前用過的裝置打開網站一次，就會自動幫新金鑰解鎖；如果沒有那台裝置了，只能重新開始。</span><button class="btn danger" data-reset>重新開始（清空舊行程）</button></div>`,
-      error: `<div class="cal-banner"><span>${esc(st.msg)}</span><button class="btn" data-retry>再試一次</button></div>`
+      error: `<div class="cal-banner"><span>${esc(st.msg)}</span><button class="btn" data-unlock>🔑 重新設定金鑰</button><button class="btn" data-retry>再試一次</button></div>`
     }[st.status] || "";
 
     root.innerHTML = `
