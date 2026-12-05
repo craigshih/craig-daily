@@ -1,8 +1,8 @@
 // 每日市場洞察：由 scripts/fetch_market.py 自動產生（每天台灣時間 08:30，中午、傍晚各再抓一次），請不要手動改
 window.CD = window.CD || {};
-window.CD.marketUpdated = "2026-12-05 21:05";
+window.CD.marketUpdated = "2026-12-06 02:40";
 window.CD.marketGroups = [{"id": "tw", "name": "財經・台股美股"}, {"id": "strategy", "name": "商業與戰略"}, {"id": "tech", "name": "科技・新創・創投"}, {"id": "growth", "name": "行銷・產品・增長"}, {"id": "smb", "name": "創業與中小企業"}];
-window.CD.marketSummary = {"text": "今日焦點聚於三大趨勢：AI與量子運算持續滲透企業與金融領域，驅動組織重塑工作與投資決策；半導體供應鏈與美國升息預期交織，影響股債市場走向；以及金融服務平台與數位化交易模式加速演進，改變投資人行為與成本結構。", "watch": ["AI在企業治理與員工專注力的雙重挑戰", "美國升息與半導體投資的風險平衡", "數位金融平台的手續費與服務創新"]};
+window.CD.marketSummary = {"text": "今日焦點聚於美國升息與量化寬鬆的交叉路口、AI 於企業與供應鏈的落地，以及日本長期低利率債市的結構性風險。美國經濟走強推升利率，同時企業在 AI 轉型與量子運算上面臨治理與人才挑戰；日本公債低利率則顯示財政與人口老化的長期壓力，對投資與匯率策略具深遠影響。", "watch": ["美國升息節奏與企業資金成本變化", "AI 文化落差與組織落實成效", "日本低利率債務風險與匯率波動"]};
 window.CD.marketStatus = [{"source": "市場先生", "ok": true, "count": 3}, {"source": "MacroMicro 財經M平方", "ok": true, "count": 2}, {"source": "大叔美股筆記", "ok": true, "count": 3}, {"source": "Harvard Business Review", "ok": true, "count": 3}, {"source": "Business Insider", "ok": true, "count": 3}, {"source": "Fast Company", "ok": true, "count": 3}, {"source": "TechCrunch", "ok": true, "count": 3}, {"source": "The Verge", "ok": true, "count": 2}, {"source": "Wired", "ok": true, "count": 2}, {"source": "Springwise", "ok": true, "count": 2}, {"source": "Lenny's Newsletter", "ok": true, "count": 2}, {"source": "Brian Balfour（Reforge）", "ok": true, "count": 0}, {"source": "HubSpot Blog", "ok": true, "count": 2}, {"source": "Shopify Blog", "ok": true, "count": 2}, {"source": "Entrepreneur", "ok": true, "count": 3}, {"source": "Small Business Trends", "ok": true, "count": 2}];
 window.CD.market = [
   {
@@ -13,7 +13,7 @@ window.CD.market = [
     "date": "2026-12-05",
     "excerpt": "",
     "titleZh": "日本公債為何長期低利率？一次看懂原因、經濟影響與債務風險",
-    "takeaway": "說明低利率背後的政策與風險，助企業評估資金成本與債務策略。"
+    "takeaway": "低利率源自人口老化與高儲蓄，提醒投資人關注日圓貶值與債務可持續性。"
   },
   {
     "source": "市場先生",
@@ -23,7 +23,7 @@ window.CD.market = [
     "date": "2026-12-04",
     "excerpt": "",
     "titleZh": "美股可以24小時交易嗎？2026年Firstrade、IB盈透證券、嘉信證券交易時間",
-    "takeaway": "解析美股全天交易平台，提供投資人跨時區操作的可行性與限制。"
+    "takeaway": "介紹美股延伸交易平台，投資者可利用非正規時段捕捉流動性與套利機會。"
   },
   {
     "source": "市場先生",
@@ -33,7 +33,7 @@ window.CD.market = [
     "date": "2026-12-03",
     "excerpt": "",
     "titleZh": "2026中國信託銀行基金定期定額優惠：0申購手續費、0信託管理費(附APP申購圖解)",
-    "takeaway": "零手續費優惠降低投資門檻，吸引散戶加碼基金配置。"
+    "takeaway": "零手續費優惠降低投資門檻，對台灣散戶資產配置與基金市場競爭有刺激作用。"
   },
   {
     "source": "MacroMicro 財經M平方",
@@ -42,8 +42,8 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOLWZmekRhbzJqVTlsWU1kSWJxMTI0MVlla29RT00tU3J1NWtpdWozT1BCZ0pwUFh0Y0F3Um42MENfSER0SExUUEZuU2w3UGVkOVhHbWFwZ0U5Y1F2a0pMbndiX3FiYXRaUVRhY2VpeWVRXzVtdHc2UElrNjZfcm1XNFB1OS1oOHNlZkZxQWRFVUNRUERrbXlqN2RBWko1NjduLXE1MURlRGRXdy13LXFJc2VNcC1xT3pFRTBwZWRTZU5laFhXVGtlOHVsWnpEdlFpM1N3M0pyOGtadFhKMHF5RlQ1SDdXZU9NUnNtbzg0eXFxR0plTmhrRnZGdWljZGRtdk51R1RsSGwzNGU0NW9rVXEybVJHSmJrVjVHNGgzUkNqWGpWOXdVZg?oc=5",
     "date": "2026-12-01",
     "excerpt": "",
-    "titleZh": "【展望2027系列五】美國經濟越強、市場越慌？2027升息拐點與股匯債推演！",
-    "takeaway": "預測升息時點與資產配置衝擊，指導企業資本管理與風險對沖。"
+    "titleZh": "【展望 2027 系列五】美國經濟越強、市場越慌？2027升息拐點與股匯債推演！",
+    "takeaway": "預測美國2027升息轉折點，提示資產配置需平衡股、匯、債三大類別風險。"
   },
   {
     "source": "MacroMicro 財經M平方",
@@ -53,7 +53,7 @@ window.CD.market = [
     "date": "2026-11-29",
     "excerpt": "",
     "titleZh": "【MM一週盤前】黃仁勳回歸、關稅再起、PCE超預期，本週關注美國非農就業！",
-    "takeaway": "結合科技領袖動向與宏觀指標，提示短期市場波動因素。"
+    "takeaway": "黃仁勳回歸暗示AI硬體需求回暖，關稅與PCE指標將左右短期市場波動。"
   },
   {
     "source": "大叔美股筆記",
@@ -62,8 +62,8 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZRGxOV2VjQ0dzZTN5aUdyczRUNWgwazUzZ3dMX2tweUdjN0k0NGthMXVpRkRBVEJ1MUs0bnZLVHRGanFXWXI4OHQwcm5fMVZIcnFwbG9HQ05pV3c5R0xlRHc5UDE?oc=5",
     "date": "2026-12-05",
     "excerpt": "",
-    "titleZh": "每日重點261204 Substack大叔留言重點",
-    "takeaway": "匯總當日投資觀點，提供快速決策參考。"
+    "titleZh": "每日重點 261204 Substack 大叔留言重點",
+    "takeaway": "彙整當日美股與宏觀要點，提供快速決策參考。"
   },
   {
     "source": "大叔美股筆記",
@@ -73,7 +73,7 @@ window.CD.market = [
     "date": "2026-12-04",
     "excerpt": "",
     "titleZh": "高盛升級美光，卻調降目標價",
-    "takeaway": "分析分析師看法分歧，提醒半導體投資需審慎評估。"
+    "takeaway": "雖看好技術領先，卻因估值過高下調目標，提醒投資者審慎評估成長與估值的落差。"
   },
   {
     "source": "大叔美股筆記",
@@ -82,8 +82,8 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfZFBvc1pyQmNFN0xYd3V1eG50NnE0R1FYbXRid2lkUzlPYjVqMUlCWmVRaHEtV3JJa1RycEtFODNWUGdyNngxM2VIaUl3QzN2Q2pseE90QzFDM2RUQ3FPM1RrVko?oc=5",
     "date": "2026-12-04",
     "excerpt": "",
-    "titleZh": "每日重點261203 Substack大叔留言",
-    "takeaway": "提供前一天的市場洞見，協助投資人調整持倉。"
+    "titleZh": "每日重點 261203 Substack 大叔留言",
+    "takeaway": "提供前一天的市場觀察與策略建議，協助讀者調整投資布局。"
   },
   {
     "source": "Harvard Business Review",
@@ -92,8 +92,8 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zS0E5WU9JbGlpY19XRC14WFl0cUFsQ1ZuNjRXY091enNPZ1F3SXhXY3QtQzFNM2hDdjRzRUlrQW5kMXE0bW9KazVfOWtuUUtKb3p5SUNKS045THlLeXJYbmt0YkZiWWhY?oc=5",
     "date": "2026-12-05",
     "excerpt": "",
-    "titleZh": "協助員工找回專注力",
-    "takeaway": "提出提升員工專注力的實務方法，對組織效率有直接影響。"
+    "titleZh": "幫助員工找回專注力",
+    "takeaway": "提出提升員工注意力的管理技巧，對提升團隊效率與創新有直接幫助。"
   },
   {
     "source": "Harvard Business Review",
@@ -103,7 +103,7 @@ window.CD.market = [
     "date": "2026-12-04",
     "excerpt": "",
     "titleZh": "董事會必知的量子運算要點",
-    "takeaway": "說明量子運算的商業潛力與治理挑戰，提醒董事會提前布局。"
+    "takeaway": "解釋量子計算的商業潛力與風險，提醒企業領導層提前規劃技術投資路線。"
   },
   {
     "source": "Harvard Business Review",
@@ -112,38 +112,48 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONE55ejl4djdlYzc2RHJPVzd5NV9kbjJRaXkyWV84UXh1Y0UxcDZpSl9qVlBlM0ttREZ1UUVaQ2V6b1lja3NTRG1WY1BwUTJDWFJqT0hVTmc0dENoNXZWcHRxWFRicFdZOGp2Ul96NFEzVlFSc3VtWi1weGg4MkdBRE1COFpLdWs?oc=5",
     "date": "2026-12-04",
     "excerpt": "",
-    "titleZh": "研究：企業如何圍繞代理人組織工作",
-    "takeaway": "探討AI代理人在工作流程中的角色，指導企業組織再設計。"
+    "titleZh": "研究：公司如何圍繞代理人組織工作",
+    "takeaway": "探討 AI 代理人在工作流程中的角色，對組織設計與人才配置提供新視角。"
   },
   {
     "source": "Business Insider",
     "group": "strategy",
-    "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know.",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcy10d3RWUVlYUG9FTlhuaWNMSDVWRV92dnpsb3pIUm1KMmo4Yjc2dHpUYS0xUGY0cGdiT2tKNXpzTXFQc3BiQkZ2bDNRQ044czNBcS04SlBWZnlWLXFYeGdMSmxOblAzZEJ4SE1GcnhDZE1Qejc1ZnZJUTNvclZfeXdCRDBvdnRvcGlR?oc=5",
-    "date": "2026-12-05",
+    "title": "Elon Musk brands Lewis Hamilton a 'hypocrite' after the F1 driver calls out the ultra-rich",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWJvUl9ycWQtR3FSOHNjeDhwWEhMMVpIWjZOMXhQdUR4Tm52cFJtSlE0U2FSZFJzdjJjc1VlNlVKMjF2RVJ6TUJ3UGNydDlzSjk4UEl3U0VoZk1Wek53MHZ6Z29RVTduM2Rva3VuemdtU1BleUFtOF9LZElmTEswcUdnRW9JZnRSbzg0NmZFc0VWVEtORUxSU1FhaE4tdUtPUlNFSjFKUktQY01vTk9SWFMzQU4yeFNEaXVkYQ?oc=5",
+    "date": "2026-12-06",
     "excerpt": "",
-    "titleZh": "Nvidia 正組建智慧團隊解決 Jensen Huang 的晶片追蹤問題，以下是已知資訊",
-    "takeaway": "Nvidia組建專案團隊解決晶片追蹤，顯示供應鏈透明化需求上升。"
+    "titleZh": "Elon Musk 稱 Lewis Hamilton 為「偽君子」回應 F1 車手抨擊超富豪",
+    "takeaway": "此事件顯示名人與企業形象的公共關係風險，企業需謹慎管理高層言論。"
   },
   {
     "source": "Business Insider",
     "group": "strategy",
-    "title": "I leaned on AI so heavily at work that I became deskilled. Here’s how I'm trying to reskill.",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2xZRkwzTzBWQ1IzTXVOckR0NHJlZHdBbUM0dXdJanpTS0tMaVdrSjVsbGxweXJjZ3laTk1pemRvVVJubGFSZFZkYjU4eWg4c3k3U1g2SGhISzhDMUNpV0YyTFFyMG9CTllLNkxkSHl4OWE1MEFNbkdwbl9pWnZrdGxKQnBzR0tDUnhRMkJhRHl1ZDB1dmk0?oc=5",
+    "title": "Our family of 4 traded a house in the countryside for a smaller apartment in the city",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0ZzZS1odmRSS1gtc1VwV3ZFVXhCRjgwdzBsbjltZENwVmZYU3pOR25VMjd0Rzh2YUxnVTh0MXlqR0h2aDRkQnU0aDMtY0JVeE9NSkhKQmxpWDAyRE9zQTZxOFpfWTViYU9UNVI2dTVOWWZuTlNQYmJNRFV6R2UzaTdwa0txbG9yS1VuaHd1TGRnY3VzLWRXanpTZzFpNFU?oc=5",
     "date": "2026-12-05",
     "excerpt": "",
-    "titleZh": "我在工作上過度依賴 AI，導致技能退化，正努力重新學習",
-    "takeaway": "提醒過度依賴AI可能導致技能退化，倡導持續再學習。"
+    "titleZh": "我們一家四口把鄉下房子換成城市小公寓的故事",
+    "takeaway": "反映都市化與居住成本上升的趨勢，對房地產投資與城市規劃有啟示。"
   },
   {
     "source": "Business Insider",
     "group": "strategy",
-    "title": "Dating Apps Don't Want Your AI Wingman Sliding Into a Stranger's DMs",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWJ4eHM5RUd0bXJPSno3MHhOaktrMDRrNDVDRHNKYkZLRDNoZzhkVk1KbVFqNTJJQkV5QjhFdGxNQjNYQlo2cW9RVXNsejNWYXdtdjJtcGMxWUpPSWJLRUY0SlRCbUIwUTNXSUFKNC1xYXJ3VVpVN0pqMFo1S2xIcno5NFI3czU1UHY2MktiRFNVWGs?oc=5",
+    "title": "From winning Formula 1 to supplying the FBI and British military, how a South African racer built a $151m business",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHpYSGhFLVU2eG5LRElOeXI0LWZiV2NjcFlUUE5pWWk4bXQtVnRwRGk1THZpd3hVSmswMVJ4RkpYdTRqTDdwSTJadE1DaWlQTXpFcFpGNk1DcUFkN3poVGRUQTlUUVRkc256aTJSMXhNcW1kc1ctVFdpdThLTWM0YkNqc3pnZDZVMU56Yng2bGpfOWtSMmRFbkVfS1JlLXNYUlRXUGlkd184T3ZSbnlwbFZ1ai1hT0xWSWo4VkQ4VDFpN0s4M0JCczdGSG9LTHhNdVU2anUzREk?oc=5",
     "date": "2026-12-05",
     "excerpt": "",
-    "titleZh": "交友軟體不想讓你的 AI 搭檔滑入陌生人私訊",
-    "takeaway": "揭露AI在社交平台的隱私與倫理風險，對數位產品設計具警示意義。"
+    "titleZh": "從贏得F1到供應FBI與英軍，南非車手打造1.51億美元事業",
+    "takeaway": "說明個人品牌與技術專長如何跨足軍事與安全市場，提供創業者多元化路徑。"
+  },
+  {
+    "source": "Fast Company",
+    "group": "strategy",
+    "title": "Want to increase your ROI on AI? Bridge the AI-culture gap",
+    "link": "https://www.fastcompany.com/91631691/want-to-increase-roi-on-ai-bridge-the-ai-culture-gap-leadership-ai",
+    "date": "2026-12-05",
+    "excerpt": "The head of AI transformation at a major global logistics company was facing a dilemma. The company had recently invested a lot of capital in building infrastructure for AI transformation but its employees, who numbered…",
+    "titleZh": "想提升 AI 投資回報率？先彌合 AI 與企業文化的鴻溝",
+    "takeaway": "指出 AI 基礎建設若無文化支撐難以產出效益，企業需同步推動組織變革。"
   },
   {
     "source": "Fast Company",
@@ -152,8 +162,8 @@ window.CD.market = [
     "link": "https://www.fastcompany.com/91653138/costcos-co-founder-built-440-billion-retail-giant-thanks-big-lesson-first-boss",
     "date": "2026-12-05",
     "excerpt": "As a college student at San Diego Junior College, Sinegal wanted to find a job that fit his schedule. A friend told him about a new warehouse club, FedMart, that needed help stocking shelves. The founder of FedMart, Sol…",
-    "titleZh": "Costco 共同創辦人憑第一位老闆的教訓打造 4400 億美元零售巨擘",
-    "takeaway": "分享零售創業成功要素，對新創與傳統零售策略提供啟示。"
+    "titleZh": "Costco 共同創辦人從第一位老闆學到的 4400 億零售帝國課題",
+    "takeaway": "分享早期職場學習對零售規模化的啟發，對新創物流與供應鏈管理具參考價值。"
   },
   {
     "source": "Fast Company",
@@ -162,68 +172,58 @@ window.CD.market = [
     "link": "https://www.fastcompany.com/91652314/a-quick-6-point-guide-on-how-to-handle-a-notice-from-the-irs",
     "date": "2026-12-05",
     "excerpt": "If the two most beautiful words in the English language are “ check enclosed ,” then the words most likely to cause panic-induced nausea are “URGENT: Important message from the IRS enclosed.” Last month, I was the lucky…",
-    "titleZh": "收到嚇人的 IRS 通知？處理步驟在此",
-    "takeaway": "提供應對稅務警訊的實務步驟，降低企業合規風險。"
-  },
-  {
-    "source": "Fast Company",
-    "group": "strategy",
-    "title": "How a $2 hot dog helped Atlanta land the Super Bowl and World Cup",
-    "link": "https://www.fastcompany.com/91653183/how-a-2-hot-dog-helped-atlanta-land-the-super-bowl-and-world-cup",
-    "date": "2026-12-05",
-    "excerpt": "Going to a live sporting event has become an endurance test. Ticket prices climb every season. Traffic backs up for miles. Parking is a nightmare. Then you get inside and see the concession prices. At this summer’s…",
-    "titleZh": "一根 2 美元熱狗如何助 Atlanta 獲得超級碗與世界杯舉辦權",
-    "takeaway": "以小成本活動提升城市形象，示範活動行銷與公共投資回報。"
+    "titleZh": "收到嚇人的 IRS 通知該怎麼辦？",
+    "takeaway": "提供美國稅務危機應對步驟，對跨境企業與個人財務規劃具實務指引。"
   },
   {
     "source": "TechCrunch",
     "group": "tech",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "date": "2026-12-05",
-    "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "titleZh": "Nvidia 在最新 SEC 申報中指責自家高層，黃仁勳調查持續",
-    "takeaway": "Nvidia內部治理問題曝光，提醒投資人關注企業領導層風險。"
+    "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+    "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+    "date": "2026-12-06",
+    "excerpt": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+    "titleZh": "XGIMI Elfin Flip 4K 投影機評測：小巧機身呈現驚人畫質",
+    "takeaway": "以較低價格提供 4K 雷射投影，顯示硬體成本下降將推動商務與教育應用。"
   },
   {
     "source": "TechCrunch",
     "group": "tech",
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "date": "2026-12-05",
-    "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "titleZh": "OpenAI 年化營收約 500 億美元",
-    "takeaway": "OpenAI營收規模顯示AI商業化成熟度，影響產業投資布局。"
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "date": "2026-12-06",
+    "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "titleZh": "Nvidia CEO Jensen Huang 在國會聽證會上說「我不記得」138 次",
+    "takeaway": "CEO 多次迴避問題顯示監管壓力升高，投資者需關注半導體政策風險。"
   },
   {
     "source": "TechCrunch",
     "group": "tech",
-    "title": "Yo is back to remind us of a time when the internet was fun",
-    "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-    "date": "2026-12-05",
-    "excerpt": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-    "titleZh": "Yo 回歸，提醒我們網路曾經的趣味時代",
-    "takeaway": "老牌訊息應用復興顯示用戶對簡潔互動的需求，啟發產品差異化。"
+    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+    "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+    "date": "2026-12-06",
+    "excerpt": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+    "titleZh": "Pebble 75 美元環形裝置讓 AI 代理人觸手可及",
+    "takeaway": "將 AI 代理人硬體化為可穿戴裝置，預示個人助理市場的硬體創新方向。"
   },
   {
     "source": "The Verge",
     "group": "tech",
-    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+    "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
     "date": "2026-12-05",
-    "excerpt": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do…",
-    "titleZh": "Chamberlain 為自身取得永久資料授權，可能用於訓練 AI",
-    "takeaway": "家居智能設備收集資料授權，引發隱私與AI訓練的法規討論。"
+    "excerpt": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard…",
+    "titleZh": "Hallmark PlayStation 裝飾品只要 20 美元的復刻版",
+    "takeaway": "結合懷舊與低價商品，顯示品牌跨界商品的市場需求與粉絲經濟潛力。"
   },
   {
     "source": "The Verge",
     "group": "tech",
-    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
     "date": "2026-12-05",
-    "excerpt": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including…",
-    "titleZh": "TSMC 在亞利桑那啟動第五座晶圓廠動工",
-    "takeaway": "台積電在美擴產顯示供應鏈多元化，對半導體投資與地緣策略重要。"
+    "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots…",
+    "titleZh": "如何訓練你的機器人？Odyssey CEO Oliver Cameron 分享",
+    "takeaway": "介紹以世界模型驅動機器人學習的前沿技術，對自動化與物流產業具啟發。"
   },
   {
     "source": "Wired",
@@ -232,8 +232,8 @@ window.CD.market = [
     "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
     "date": "2026-12-05",
     "excerpt": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
-    "titleZh": "Jensen Huang 的證詞令人尷尬",
-    "takeaway": "Nvidia CEO在國會聽證會表現受批，提醒高層溝通風險。"
+    "titleZh": "Jensen Huang 的聽證會表現令人尷尬",
+    "takeaway": "批評 Nvidia CEO 在國會的表現，提醒投資者關注公司治理與公共形象。"
   },
   {
     "source": "Wired",
@@ -242,8 +242,8 @@ window.CD.market = [
     "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
     "date": "2026-12-04",
     "excerpt": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-    "titleZh": "Jensen Huang 的故事不斷變化",
-    "takeaway": "持續變化的CEO敘事反映公司策略不確定性，投資人需警惕訊息一致性。"
+    "titleZh": "Jensen Huang 的故事持續變化",
+    "takeaway": "持續的說辭變化顯示公司在政策壓力下的訊息管理挑戰。"
   },
   {
     "source": "Springwise",
@@ -252,8 +252,8 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTU9kdy1RUHU4MkJCckZ5YVpnMmFnWWppUUxWMlZENG9pLXlTWWVOSDNBOXRDdjZGSlBkV0NCOVlVZXY2NVZlZEwtcHJpZWpzVktjY3lhR19sSjdneXpqR1A0emZQMEVQd05LNXRQeVgzTnZ1ZnNlYk9YcjNFZU1YV1hzVmpGcHlGMk5IbFlPc1N1WVNybkZEWno2aDVfc29YazFmRi03eFLSAbQBQVVfeXFMUFp2OGFtOTBEbWFnQXdWZ0wzWmpydDkyUWtFbE9nV3AybmZTTjZyTUxIYndRMDh0MjhEVXhmUU9vS1h0RnN0QjI5WlNaQTdYQzdwcW9FUFE3SWRaeDBiZm42Y1JBUzRJNmdfOHVnR1hpRENvX0RzMWQ1b21FZk96Yjh5Y2J1Wk5Zcm45M2x2LVdRZlBjRUtrUHo3WHZGT1VfRnJiUWFoM3pRR284SkZsQUFtekJT?oc=5",
     "date": "2026-12-04",
     "excerpt": "",
-    "titleZh": "智慧水資源管理解決方案：品質監測",
-    "takeaway": "智慧水質監測技術提升供應鏈永續管理，適用製造與農業。"
+    "titleZh": "智慧水管理解決方案：品質監測",
+    "takeaway": "新技術可即時監測水質，對工業與城市基礎設施的永續管理提供支援。"
   },
   {
     "source": "Springwise",
@@ -263,7 +263,17 @@ window.CD.market = [
     "date": "2026-12-04",
     "excerpt": "",
     "titleZh": "創新技術捕捉工業二氧化碳排放",
-    "takeaway": "新碳捕捉技術降低工業排放，為綠色轉型提供商業模式。"
+    "takeaway": "降低碳排放的技術突破，有助於企業達成 ESG 目標與減碳合規。"
+  },
+  {
+    "source": "Lenny's Newsletter",
+    "group": "growth",
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "link": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "date": "2026-12-06",
+    "excerpt": "Community Wisdom 308",
+    "titleZh": "社群智慧：缺少建構的樂趣、職涯成長與財務穩定、為孩子製作 AI 卡通等",
+    "takeaway": "彙整多元職場與生活議題，提醒創業者兼顧熱情與財務規劃。"
   },
   {
     "source": "Lenny's Newsletter",
@@ -272,18 +282,8 @@ window.CD.market = [
     "link": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
     "date": "2026-12-01",
     "excerpt": "How to communicate effectively to executives in high-stakes situations",
-    "titleZh": "簡潔、精彩、迅速離場",
-    "takeaway": "教導在高壓情境下向主管簡潔傳遞關鍵資訊，提升決策效率。"
-  },
-  {
-    "source": "Lenny's Newsletter",
-    "group": "growth",
-    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-    "link": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-    "date": "2026-12-01",
-    "excerpt": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-    "titleZh": "🎙️ 我的 AI 之路：2026 年末模型測試與 5 種實用 AI 影片工作流程",
-    "takeaway": "分享最新AI模型與影片工作流程，對內容創業與行銷自動化有參考價值。"
+    "titleZh": "簡潔、精闢、快速離場：高階主管在高壓情境下的溝通技巧",
+    "takeaway": "提供在關鍵會議中有效傳訊的要點，提升領導者決策影響力。"
   },
   {
     "source": "HubSpot Blog",
@@ -292,8 +292,8 @@ window.CD.market = [
     "link": "https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company",
     "date": "2026-12-04",
     "excerpt": "A CRM with email automation for a moving company records quote requests, tracks potential jobs, and sends emails when a contact or deal meets predefined conditions. It can acknowledge inquiries, follow up after…",
-    "titleZh": "說明搬家公司用的電子郵件自動化 CRM",
-    "takeaway": "說明搬家業CRM自動化應用，提升客戶追蹤與營收轉換。"
+    "titleZh": "搬家公司 CRM 與 Email 自動化說明",
+    "takeaway": "說明如何用 CRM 自動追蹤報價與客戶，提升搬家服務的營運效率。"
   },
   {
     "source": "HubSpot Blog",
@@ -302,28 +302,38 @@ window.CD.market = [
     "link": "https://blog.hubspot.com/marketing/find-keywords-google-analytics",
     "date": "2026-12-04",
     "excerpt": "Google Analytics 4 (GA4) doesn’t show the organic search queries people type into Google on its own. To find those keywords in Google Analytics, connect a verified Google Search Console property to a GA4 web data…",
-    "titleZh": "Google Analytics 4 關鍵字搜尋教學",
-    "takeaway": "提供GA4關鍵字查找技巧，協助行銷優化搜尋流量。"
+    "titleZh": "如何在 GA4 中找出關鍵字",
+    "takeaway": "教導將 Search Console 連結至 GA4 以獲取搜尋關鍵字，提升數位行銷洞察。"
   },
   {
     "source": "Shopify Blog",
     "group": "growth",
-    "title": "Instagram Affiliate Marketing: How to Start in 2027",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWjF5QzNncTlJM0ZuU3RkQmtxYzdBeFNMN1dIU1A4YmI5dzZnMnA4YmJ5ak0ybFhCOEVkTG9VQVgtS3pkY0huMmlJYVotdkd6Qjc5bWRfV2d0UUFfMWhfZmN1dHhwUmlmYkE?oc=5",
-    "date": "2026-12-02",
+    "title": "B2B2C: What It Is, Examples, Pros and Cons (2026)",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oamE5Y0ttYTJBYzdjVmxwbWlvUTBTXy1ZMlE1STdFeEtoNU9BN1JwblhHTDJtR0xZS0xBUjJ1cWxtc0lmeGsxQ1FB?oc=5",
+    "date": "2026-12-03",
     "excerpt": "",
-    "titleZh": "Instagram 聯盟行銷：2027 年入門指南",
-    "takeaway": "指導2027年Instagram聯盟行銷入門，助電商擴大曝光。"
+    "titleZh": "B2B2C：概念、案例、優缺點（2026）",
+    "takeaway": "解析 B2B2C 商業模式的運作與挑戰，供企業設計多層次客戶體驗參考。"
   },
   {
     "source": "Shopify Blog",
     "group": "growth",
-    "title": "Hire Customer Service Reps for Your Ecommerce Store (2026)",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5MzA5VjFfU0hmM3h2YjhvN0lZaTVKdUNNTXFzR2ZHNlJXMjNwb0w1b29LRVdfeGZEaFhlUlc0LXBaUWgtOU9lWER6RDhKMDRlTkZNdmxTVGJUbm9BQWVaYVBKckVRMjg?oc=5",
-    "date": "2026-12-01",
+    "title": "Manscaped Revenue: Paul Tran’s Founder Story (2026)",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GdGpDeHFLclc5OFROaHdoYUlodmpSQnd2d0g3UnhzN19oWjh6a1NLcGxZTkNwRnpzZ3N6OXFLc0VsNVVLajlmV2VBQmp3UmpRNWZGOTc2NWxPSDZPWjU2UlBfTHlMeHoxOWJocG5jTzZfVDNn?oc=5",
+    "date": "2026-12-03",
     "excerpt": "",
-    "titleZh": "2026 年招聘客服人員服務你的電商店鋪",
-    "takeaway": "解析2026年電商客服招聘要點，提升顧客滿意度與留存。"
+    "titleZh": "Manscaped 營收：創辦人 Paul Tran 的故事（2026）",
+    "takeaway": "從個人護理品牌成長說明利基市場與品牌故事行銷的成功要素。"
+  },
+  {
+    "source": "Entrepreneur",
+    "group": "smb",
+    "title": "Nobody Argued in My Leadership Meeting. That Was the Warning That Something Was Wrong.",
+    "link": "https://www.entrepreneur.com/building-a-business/nobody-argued-in-my-leadership-meeting-that-was-the-warning-that-something-was-wrong",
+    "date": "2026-12-05",
+    "excerpt": "Early clarity from the person with the most power quietly prices honest disagreement out of the room. Here's how to avoid that.",
+    "titleZh": "領導會議沒人反對是危險訊號",
+    "takeaway": "提醒管理者鼓勵異議，以避免決策盲點與組織停滯。"
   },
   {
     "source": "Entrepreneur",
@@ -332,8 +342,8 @@ window.CD.market = [
     "link": "https://www.entrepreneur.com/building-a-business/4-ai-strategies-id-use-to-build-a-profitable-one-person-business-in-2027-no-staff-no-code",
     "date": "2026-12-05",
     "excerpt": "AI is reshaping how businesses launch, uncover opportunities and gain a competitive edge before their first sale.",
-    "titleZh": "2027 年打造獨資盈利事業的 4 大 AI 策略（無員工、免程式碼）",
-    "takeaway": "提出AI無人力、免程式化創業策略，適合個人創業者快速獲利。"
+    "titleZh": "2027 年單人企業的 4 大 AI 策略（無員工、無程式碼）",
+    "takeaway": "列出利用 AI 建立低成本獨立事業的路徑，對個人創業者具實務指引。"
   },
   {
     "source": "Entrepreneur",
@@ -342,18 +352,18 @@ window.CD.market = [
     "link": "https://www.entrepreneur.com/building-a-business/what-actually-predicts-long-term-career-success-i-found-the-answer-at-my-college-reunion",
     "date": "2026-12-05",
     "excerpt": "A 35th college reunion revealed three distinct career paths—and why intentional choices, focused effort and curiosity make the difference over time.",
-    "titleZh": "真正預測長期職涯成功的因素是什麼？我在大學同學會找到答案",
-    "takeaway": "探討職涯長期成功因素，對人才發展與企業留才有啟示。"
+    "titleZh": "什麼真正預測長期職涯成功？校友聚會的啟示",
+    "takeaway": "指出主動學習、目標設定與好奇心是長期職涯成長的關鍵因素。"
   },
   {
-    "source": "Entrepreneur",
+    "source": "Small Business Trends",
     "group": "smb",
-    "title": "How to Avoid the High Costs of Traditional Business Ownership While Building a Business for Long-Term Growth",
-    "link": "https://www.entrepreneur.com/building-a-business/how-to-avoid-the-high-costs-of-traditional-business-ownership-while-building-a-business-for-long-term-growth",
+    "title": "Salesforce Reports Record Q3 Revenue, Boosts AI Product Adoption",
+    "link": "https://smallbiztrends.com/salesforce-reports-record-q3-revenue-boosts-ai-product-adoption/",
     "date": "2026-12-05",
-    "excerpt": "As entrepreneurs rethink the cost of business ownership, leaner models offer a way to reduce financial pressure, invest strategically and build for long-term growth.",
-    "titleZh": "避免傳統企業高成本，同時打造長期成長的事業",
-    "takeaway": "分享降低傳統營運成本的模式，助企業追求永續成長。"
+    "excerpt": "Salesforce reported record Q3 revenue of $11.6 billion, up 13%, as AI product adoption accelerated. See what its growth means for small businesses evaluating CRM tools and costs.",
+    "titleZh": "Salesforce 公布創紀錄的 Q3 營收，AI 產品採用加速",
+    "takeaway": "AI 產品成為營收新動能，對中小企業 CRM 選型與成本評估產生影響。"
   },
   {
     "source": "Small Business Trends",
@@ -362,17 +372,7 @@ window.CD.market = [
     "link": "https://smallbiztrends.com/yearly-performance-review/",
     "date": "2026-12-05",
     "excerpt": "Discover how to effectively conduct a yearly performance review with our comprehensive step-by-step guide. Enhance employee engagement, set clear goals, and foster professional growth in your organization.",
-    "titleZh": "年度績效評估執行步驟指南",
-    "takeaway": "提供年度績效評估步驟，提升組織績效管理與員工發展。"
-  },
-  {
-    "source": "Small Business Trends",
-    "group": "smb",
-    "title": "Canva Enhances Craft, Allows Users to Add Reference Images for Custom Designs",
-    "link": "https://smallbiztrends.com/canva-enhances-craft-allows-users-to-add-reference-images-for-custom-designs/",
-    "date": "2026-12-05",
-    "excerpt": "Canva Craft now lets users add up to 12 reference images to guide custom designs, plan cohesive layouts, and edit finished visuals with Magic Layers.",
-    "titleZh": "Canva 強化設計功能，允許使用者加入參考圖像自訂設計",
-    "takeaway": "Canva新功能支援參考圖加入，提升設計效率與客製化能力。"
+    "titleZh": "年度績效評估步驟指南",
+    "takeaway": "提供系統化的績效評估流程，協助企業提升員工參與度與目標落實。"
   }
 ];
