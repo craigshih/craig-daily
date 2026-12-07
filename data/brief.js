@@ -2,14 +2,14 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-07",
-  "dayType": "NORMAL",
-  "headline": "Craig，今天上午參加金融前瞻論壇，掌握未來十年趨勢！",
+  "date": "2026-12-08",
+  "dayType": "OPEN",
+  "headline": "Craig，今天資訊滿載，先挑三篇市場文章快速瀏覽，掌握趨勢！",
   "terrain": [
     0.15,
-    0.38,
-    0.6,
-    0.38,
+    0.15,
+    0.15,
+    0.15,
     0.15,
     0.15,
     0.15,
@@ -27,45 +27,38 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "先喝杯咖啡，快速瀏覽今天的市場文章，挑出最關鍵的資訊備會議使用。"
+      "text": "喝杯咖啡，先瀏覽最新的市場概況，調整今天的閱讀重點。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "若有時間，整理會議筆記，寫下兩三個可行的研究方向或課題。"
+      "text": "安排時間深入閱讀挑選的三篇文章，做筆記。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "放鬆一下，閱讀輕鬆內容，讓大腦休息，為明天充電。"
+      "text": "整理筆記，思考如何應用於你的研究或課業。"
     }
   ],
-  "needs": [
-    {
-      "title": "參加金融前瞻論壇",
-      "text": "準時出席 {src}，掌握金融未來趨勢，為課題提供實務視角。",
-      "srcLabel": "實驗室行事曆",
-      "link": "https://event.ctee.com.tw/finance10-40119"
-    }
-  ],
+  "needs": [],
   "resolved": [],
   "sections": [
     {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "Routing Number是什麼？路由號碼用途與SWIFT Code的差別",
-          "text": "Routing Number 文章讓你了解國際匯款基礎，對金融模型建構有幫助。（{src}）",
+          "title": "IB01值得投資嗎？市場先生完整評價iShares 0~1年期美債ETF",
+          "text": "IB01值得投資嗎？提供債券ETF的基礎評估，對金融市場分析很有幫助。（{src}）",
           "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PbEx3b0FNSk53anJ6dER4WGVzMS1wbVpsZDNfR1NZQWtaa291V2tvdFhfamNud1lWaFBGLVZZS0RONUNiVjVoVTU5bkRkMDBGRUpTSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WERSUV90cU9SdW82WVV5NXBJSGY4ajlfU0NFbFVPcjZFZlRnaWw3X3N0VGE5aVMxTU9lU1pMVGc5OFFiWW56d0NJY3FaNXVaeXUw?oc=5"
         },
         {
           "title": "【MM一週盤前】美國非農就業意外停滯，本週聯準會重磅登場！",
-          "text": "MM一週盤前解析美國非農與聯準會動向，直接影響宏觀經濟研究。（{src}）",
+          "text": "【MM一週盤前】美國非農就業意外停滯，本週聯準會重磅登場！讓你掌握美國經濟動向。（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPem00QjdIUGFJUXFtTHVaSmVNT1NEZVl2Y2ZuZzFpZ2V1SjV2YnZQMnBKQVByVTQtckFUNV9GN0pxUFlrVXpBSmNYY0daNGxkUUlOSENtNzFGaFRlUk4teDNKNWk5MGQxUFBaOC1YM1NBendYUW8wLV9aTWpsbFlZZEwyT2V1SDl2SjhySlBQSUV3a1c5TkRSRWVqV1MzZHo2dnhDSC04THR0YmV0S21IclRkRm8yaklJR0dJWGJ5R1hxZmpaeXdHLWFUOVZtRng0OHQwODlLTWlwSm1MeXdlUWVickZnUQ?oc=5"
         },
         {
-          "title": "【展望 2027 系列五】美國經濟越強、市場越慌？2027升息拐點與股匯債推演！",
-          "text": "2027 系列五預測升息拐點，提供未來市場走向的長期參考。（{src}）",
+          "title": "【展望2027系列五】美國經濟越強、市場越慌？2027升息拐點與股匯債推演！",
+          "text": "【展望2027系列五】美國經濟越強、市場越慌？預測升息拐點，對未來投資策略有啟發。（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOLWZmekRhbzJqVTlsWU1kSWJxMTI0MVlla29RT00tU3J1NWtpdWozT1BCZ0pwUFh0Y0F3Um42MENfSER0SExUUEZuU2w3UGVkOVhHbWFwZ0U5Y1F2a0pMbndiX3FiYXRaUVRhY2VpeWVRXzVtdHc2UElrNjZfcm1XNFB1OS1oOHNlZkZxQWRFVUNRUERrbXlqN2RBWko1NjduLXE1MURlRGRXdy13LXFJc2VNcC1xT3pFRTBwZWRTZU5laFhXVGtlOHVsWnpEdlFpM1N3M0pyOGtadFhKMHF5RlQ1SDdXZU9NUnNtbzg0eXFxR0plTmhrRnZGdWljZGRtdk51R1RsSGwzNGU0NW9rVXEybVJHSmJrVjVHNGgzUkNqWGpWOXdVZg?oc=5"
         },
@@ -79,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "02:35"
+  "updated": "07:40"
 };
