@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "dayType": "OPEN",
-  "headline": "Craig，今天資訊滿載，先挑三篇深度閱讀，掌握市場脈動",
+  "headline": "Craig，今天雖無行程，先把市場脈動整理好，為明日做好鋪墊。",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "先快速瀏覽新聞摘要，挑出最關鍵的三篇文章，做好閱讀計畫"
+      "text": "喝杯咖啡，快速瀏覽 MDD 最大回檔與市場波動性（0）與美股夜盤交易整理（1），把關鍵概念寫下來。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "深入閱讀挑選的文章，做筆記並思考如何應用於你的研究"
+      "text": "閱讀【行情快報】聯準會升息一碼（4），思考對台灣資金流的可能影響。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，寫下當天的收穫與疑問，為明天的學習做鋪陳"
+      "text": "放鬆一下，看看「是時候讓 Nvidia 成熟」(23) 的觀點，作為未來投資靈感。"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "行情快報：聯準會升息一碼、明年再升兩碼！何時才會停？",
-          "text": "供應鏈與 AI 變現的未來趨勢，直接關聯你的 AI 研究方向（{src}）",
+          "title": "MDD最大回檔與市場波動性，在衡量風險的關聯性",
+          "text": "0：解析波動與風險關聯，對你的風險管理模型有直接啟發。（{src}）",
+          "srcLabel": "市場先生",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VUjNGd1J6RDk3Zy1tdnY1WGZGVzhEZ2hueW8tZmtjMVJWMjVPbl9zaTFyU3QtN2VmaC1pbHdqQWtDRDJtOWRpSlktSUZKcnNsMXRn?oc=5"
+        },
+        {
+          "title": "【行情快報】聯準會升息一碼、明年再升兩碼！何時才會停？",
+          "text": "4：聯準會升息動向是宏觀環境的核心，影響課題研究的背景假設。（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUWtQd0hKYWZ3LVBORnFxUWRMQXdYRi1EcFVKU2pZazE1UXIzUENVczFzU251c19BREExWDdJYTBhdFExWEJHVjZMX2JYVElVelQxbnZlZFlNX0lxRTFZWTJCSjJyYXVoS2cweE9QMXl6cDF6NG50cWw0WktiTFhBbi1iR3RkakpiYUNqWUxFS21TaTgtaWJEd1hoWkpIZjJnbG84RXZUY2h0MUlKVTU2RHJDSjZRdGFqNVNobjF0VjhuY0VnWXVwV2Q2bkQ4aGhrU1VUaEFnd1FYOG9NSXlsdVYtNGtJdWNxTDR1a09BVEtZZ3BDRDg0UGtIU1FaNjdzTmJwTXF2RmdEdkZm?oc=5"
         },
         {
-          "title": "MM 一週盤前：美國非農就業意外停滯，本週聯準會重磅登場！",
-          "text": "聯準會升息動向與市場預期，提供宏觀經濟背景，對金融課題有幫助（{src}）",
-          "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPem00QjdIUGFJUXFtTHVaSmVNT1NEZVl2Y2ZuZzFpZ2V1SjV2YnZQMnBKQVByVTQtckFUNV9GN0pxUFlrVXpBSmNYY0daNGxkUUlOSENtNzFGaFRlUk4teDNKNWk5MGQxUFBaOC1YM1NBendYUW8wLV9aTWpsbFlZZEwyT2V1SDl2SjhySlBQSUV3a1c5TkRSRWVqV1MzZHo2dnhDSC04THR0YmV0S21IclRkRm8yaklJR0dJWGJ5R1hxZmpaeXdHLWFUOVZtRng0OHQwODlLTWlwSm1MeXdlUWVickZnUQ?oc=5"
-        },
-        {
-          "title": "展望 2027 系列六：供應鏈雜音不斷，傑文斯悖論正在鈍化？看懂 2027 AI 變現終局之戰！",
-          "text": "2027 AI 變現終局之戰的深度分析，啟發你的論文思考（{src}）",
-          "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc3BqUDJsdmtLYk1td2VOcXlMVkd0enJvaUlWTVF3eDRPbWQzMm14TVlZZU1SaG52em82SDVmZEVYTE80X09kV245VklQT3NNQ2k0TGs2MFA1cXI3ZUNpQm1fV2xSQkNKOVNmdlVpZUlfSjJjSk5hOW1VUlZyZ2hCZmh3LUdoQThEdDc1WF91RFBHbUlTSDkwZUUycWlWNHdSZXhIaS1iN0JnTEdPNzVhYzFhYXVfMkd1bHFKVUlwc0VWeThHX0s2NVF3aHA2MnplcHFQSWM4cTJqTWxNM2xjakdUcHlsZ3FUcmtDa29mYjRObHZnbzgyUXFCNDFIMUc2RjVEYXJpS1hZZw?oc=5"
+          "title": "是時候讓 Nvidia 成熟——好壞皆有",
+          "text": "23：Nvidia 的成熟化討論提供 AI 產業趨勢的深度視角，對你的 AI 相關課題有參考價值。（{src}）",
+          "srcLabel": "Wired",
+          "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "03:20"
+  "updated": "04:35"
 };
