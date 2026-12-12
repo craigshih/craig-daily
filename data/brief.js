@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "dayType": "OPEN",
-  "headline": "Craig，今天雖無行程，先把市場脈動整理好，為明日做好鋪墊。",
+  "headline": "Craig，今天資訊滿載，先挑出關鍵文章再好好吸收吧",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽 MDD 最大回檔與市場波動性（0）與美股夜盤交易整理（1），把關鍵概念寫下來。"
+      "text": "先快速瀏覽市場快報，抓住今天的宏觀脈動"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "閱讀【行情快報】聯準會升息一碼（4），思考對台灣資金流的可能影響。"
+      "text": "挑選三篇重點文章深入閱讀，做好筆記"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "放鬆一下，看看「是時候讓 Nvidia 成熟」(23) 的觀點，作為未來投資靈感。"
+      "text": "整理筆記，思考如何應用於你的研究或課題"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "MDD最大回檔與市場波動性，在衡量風險的關聯性",
-          "text": "0：解析波動與風險關聯，對你的風險管理模型有直接啟發。（{src}）",
+          "title": "原型ETF與槓桿ETF的報酬與風險差多少？以QQQ、QLD、TQQQ為比較案例",
+          "text": "原型ETF與槓桿ETF比較，幫你了解投資工具的風險與報酬，對金融研究很有參考價值（{src}）",
           "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VUjNGd1J6RDk3Zy1tdnY1WGZGVzhEZ2hueW8tZmtjMVJWMjVPbl9zaTFyU3QtN2VmaC1pbHdqQWtDRDJtOWRpSlktSUZKcnNsMXRn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tTWtNaXI1ZWFTUlBhekNWTjFIR0NKOWd0RS0yWVQ0a1dDc25XMkVuNzB2MWN1TXNoMlIweEI0dnhzUlhFbk91UUdNY0JYM1J3NUI3cVFUZ05BaHBJZFEtTXRn?oc=5"
         },
         {
           "title": "【行情快報】聯準會升息一碼、明年再升兩碼！何時才會停？",
-          "text": "4：聯準會升息動向是宏觀環境的核心，影響課題研究的背景假設。（{src}）",
+          "text": "【行情快報】聯準會升息動向，掌握利率變化對資產配置的影響（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUWtQd0hKYWZ3LVBORnFxUWRMQXdYRi1EcFVKU2pZazE1UXIzUENVczFzU251c19BREExWDdJYTBhdFExWEJHVjZMX2JYVElVelQxbnZlZFlNX0lxRTFZWTJCSjJyYXVoS2cweE9QMXl6cDF6NG50cWw0WktiTFhBbi1iR3RkakpiYUNqWUxFS21TaTgtaWJEd1hoWkpIZjJnbG84RXZUY2h0MUlKVTU2RHJDSjZRdGFqNVNobjF0VjhuY0VnWXVwV2Q2bkQ4aGhrU1VUaEFnd1FYOG9NSXlsdVYtNGtJdWNxTDR1a09BVEtZZ3BDRDg0UGtIU1FaNjdzTmJwTXF2RmdEdkZm?oc=5"
         },
         {
-          "title": "是時候讓 Nvidia 成熟——好壞皆有",
-          "text": "23：Nvidia 的成熟化討論提供 AI 產業趨勢的深度視角，對你的 AI 相關課題有參考價值。（{src}）",
-          "srcLabel": "Wired",
-          "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/"
+          "title": "為何「無聲語音」是AI新前沿——永遠在線的AI代理時代即將來臨",
+          "text": "為何「無聲語音」是AI新前沿，提供AI未來發展的前瞻視角，對你的AI課題有啟發（{src}）",
+          "srcLabel": "Fast Company",
+          "link": "https://www.fastcompany.com/91652738/why-silent-speech-is-ais-new-frontier"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "04:35"
+  "updated": "03:20"
 };
