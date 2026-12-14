@@ -1,10 +1,20 @@
 // 每日市場洞察：由 scripts/fetch_market.py 自動產生（每天台灣時間 08:30，中午、傍晚各再抓一次），請不要手動改
 window.CD = window.CD || {};
-window.CD.marketUpdated = "2026-12-14 09:40";
+window.CD.marketUpdated = "2026-12-14 22:50";
 window.CD.marketGroups = [{"id": "tw", "name": "財經・台股美股"}, {"id": "strategy", "name": "商業與戰略"}, {"id": "tech", "name": "科技・新創・創投"}, {"id": "growth", "name": "行銷・產品・增長"}, {"id": "smb", "name": "創業與中小企業"}];
-window.CD.marketSummary = {"text": "今日焦點聚於AI與半導體產業的政策與資金流向、金融市場的風險管理工具，以及供應鏈與宏觀經濟的結構性變化。美國升息與央行接力加碼、ETF槓桿產品風險、以及AI算力與晶片禁運成為投資與企業策略的關鍵議題，同時2027年AI變現與供應鏈雜音的長期趨勢也逐漸浮現。", "watch": ["AI算力封鎖對晶片供應鏈的衝擊", "ETF槓桿產品的波動風險", "央行升息循環對企業資金成本"]};
+window.CD.marketSummary = {"text": "今日焦點集中在 AI 安全與治理、金融市場波動以及供應鏈與宏觀政策的交互影響。AI 相關議題從企業內部使用、員工回饋到安全需求皆受關注；同時美聯儲持續升息、ETF 槓桿產品表現差異，以及供應鏈雜音與 AI 變現的長期布局，成為投資與策略決策的關鍵。", "watch": ["AI 安全與員工互動的最佳實踐", "美聯儲升息節奏對全球資產配置的衝擊", "槓桿 ETF 與原型 ETF 風險差距的持續演變"]};
 window.CD.marketStatus = [{"source": "市場先生", "ok": true, "count": 3}, {"source": "MacroMicro 財經M平方", "ok": true, "count": 3}, {"source": "大叔美股筆記", "ok": true, "count": 3}, {"source": "Harvard Business Review", "ok": true, "count": 3}, {"source": "Business Insider", "ok": true, "count": 3}, {"source": "Fast Company", "ok": true, "count": 3}, {"source": "TechCrunch", "ok": true, "count": 3}, {"source": "The Verge", "ok": true, "count": 2}, {"source": "Wired", "ok": true, "count": 2}, {"source": "Springwise", "ok": true, "count": 2}, {"source": "Lenny's Newsletter", "ok": true, "count": 2}, {"source": "Brian Balfour（Reforge）", "ok": true, "count": 0}, {"source": "HubSpot Blog", "ok": true, "count": 2}, {"source": "Shopify Blog", "ok": true, "count": 2}, {"source": "Entrepreneur", "ok": true, "count": 3}, {"source": "Small Business Trends", "ok": true, "count": 2}];
 window.CD.market = [
+  {
+    "source": "市場先生",
+    "group": "tw",
+    "title": "讀者提問：是否需要錢很多，才要資產配置？",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uN2ptUDRSTkk5N2hlVEJTOS1BUDB4ZUxORTAwZURGbGNFdnlUMmVnRkFTVWJ5WUZkaDh5WG9yUFd0QS02Wm5OQWxvc3F3b0J0UjU4S2t4Q0xYM1BwN2pZRjhCcWkwUQ?oc=5",
+    "date": "2026-12-14",
+    "excerpt": "",
+    "titleZh": "讀者提問：是否需要錢很多，才要資產配置？",
+    "takeaway": "探討資產配置門檻，提醒即使資金有限也應考慮分散投資以降低風險。"
+  },
   {
     "source": "市場先生",
     "group": "tw",
@@ -13,7 +23,7 @@ window.CD.market = [
     "date": "2026-12-13",
     "excerpt": "",
     "titleZh": "《巴菲特的長勝價值》讀書筆記：巴菲特的投資方法，簡單卻不容易",
-    "takeaway": "解讀巴菲特價值投資核心，提醒企業聚焦長期基本面而非短期波動。"
+    "takeaway": "重申巴菲特價值投資核心：長期持有、低成本、專注基本面，對企業策略與投資決策具指導意義。"
   },
   {
     "source": "市場先生",
@@ -22,18 +32,8 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tTWtNaXI1ZWFTUlBhekNWTjFIR0NKOWd0RS0yWVQ0a1dDc25XMkVuNzB2MWN1TXNoMlIweEI0dnhzUlhFbk91UUdNY0JYM1J3NUI3cVFUZ05BaHBJZFEtTXRn?oc=5",
     "date": "2026-12-12",
     "excerpt": "",
-    "titleZh": "原型ETF與槓桿ETF的報酬與風險差多少？以QQQ、QLD、TQQQ為比較案例",
-    "takeaway": "比較普通與槓桿ETF的回報與波動，提醒投資人慎選杠桿比例以控風險。"
-  },
-  {
-    "source": "市場先生",
-    "group": "tw",
-    "title": "MDD最大回檔與市場波動性，在衡量風險的關聯性",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VUjNGd1J6RDk3Zy1tdnY1WGZGVzhEZ2hueW8tZmtjMVJWMjVPbl9zaTFyU3QtN2VmaC1pbHdqQWtDRDJtOWRpSlktSUZKcnNsMXRn?oc=5",
-    "date": "2026-12-10",
-    "excerpt": "",
-    "titleZh": "MDD最大回檔與市場波動性，在衡量風險的關聯性",
-    "takeaway": "說明最大回撤與波動率的關聯，提供風險管理的量化參考。"
+    "titleZh": "原型ETF與槓桿ETF的報酬與風險差多少？以QQQ、QLD、TQQT為比較案例",
+    "takeaway": "比較顯示槓桿ETF報酬波動更大，投資人需衡量風險承受度與持有期間。"
   },
   {
     "source": "MacroMicro 財經M平方",
@@ -43,7 +43,7 @@ window.CD.market = [
     "date": "2026-12-13",
     "excerpt": "",
     "titleZh": "【MM一週盤前】聯準會再度升息一碼、上調點陣圖，本週歐、日、台央行接力上場！",
-    "takeaway": "央行同步升息預示全球資金成本上升，企業需檢視負債與投資時機。"
+    "takeaway": "美、歐、日、台央行同步緊縮，預示短期資金成本上升，影響企業融資與消費需求。"
   },
   {
     "source": "MacroMicro 財經M平方",
@@ -53,7 +53,7 @@ window.CD.market = [
     "date": "2026-12-10",
     "excerpt": "",
     "titleZh": "【展望 2027 系列六】供應鏈雜音不斷，傑文斯悖論正在鈍化？看懂 2027 AI 變現終局之戰！",
-    "takeaway": "預測2027年AI變現與供應鏈結構，企業應提前布局技術與彈性供應鏈。"
+    "takeaway": "指出供應鏈不確定性與 AI 商業化的長期競爭格局，提醒企業提前布局 AI 變現模型。"
   },
   {
     "source": "MacroMicro 財經M平方",
@@ -63,7 +63,27 @@ window.CD.market = [
     "date": "2026-12-10",
     "excerpt": "",
     "titleZh": "【行情快報】聯準會升息一碼、明年再升兩碼！何時才會停？",
-    "takeaway": "持續升息暗示利率高位，企業資金成本將長期受壓。"
+    "takeaway": "預測美聯儲持續升息，投資人需關注利率走向對債券與股市的衝擊。"
+  },
+  {
+    "source": "大叔美股筆記",
+    "group": "tw",
+    "title": "週報 2026.12.12",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nSDE5TGQ4bnRCZzJaYVhTUHJ6MWJiNGlheFVrSXFFOXRuLXF2UC15ZWkxNXlVbml4cHJxdkxJS3UxSVBOeVJwUWppbDYwTjY3YUI5am9sNTk0bEFaVTMxYQ?oc=5",
+    "date": "2026-12-14",
+    "excerpt": "",
+    "titleZh": "週報 2026.12.12",
+    "takeaway": "概覽本週美股走勢與重要財報，提供投資決策參考。"
+  },
+  {
+    "source": "大叔美股筆記",
+    "group": "tw",
+    "title": "每日重點 261212 -1213 Substack 大叔留言重點",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lVnhCeXJYeVlPemdZMWtiX2NIaVpzbUFPcXNVOHVNME5ObXdLRGhiQU43REU3Q2VUSnppUktNSkhnbDl5ZEZWcHVLVVliYW5fbDZaRm9XNjhSX0RNcGxCNG1iMzN5TVpkN240?oc=5",
+    "date": "2026-12-14",
+    "excerpt": "",
+    "titleZh": "每日重點 261212 -1213 Substack 大叔留言重點",
+    "takeaway": "彙整讀者關注的市場議題，突顯投資人情緒與焦點。"
   },
   {
     "source": "大叔美股筆記",
@@ -73,27 +93,27 @@ window.CD.market = [
     "date": "2026-12-14",
     "excerpt": "",
     "titleZh": "美國貿易管制2.0（下）：從 NVIDIA 到 AI 算力封鎖",
-    "takeaway": "美國限制AI算力出口，將影響半導體供應鏈與全球研發布局。"
+    "takeaway": "說明美國對高階 AI 算力的出口限制，對全球半導體供應鏈與 AI 研發構成挑戰。"
   },
   {
-    "source": "大叔美股筆記",
-    "group": "tw",
-    "title": "週報導讀：20261212下週前瞻",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PZENiRmZnUmtVRWpGRmVFM01MY1lVc0J1SUhNTHYyYk84WGo4Q1lIRmRVWHhRTk5tSElzenlmQXhZRnJsT3UyZjJjelppSUFpUHlFTnFzTlQtVmc?oc=5",
-    "date": "2026-12-13",
+    "source": "Harvard Business Review",
+    "group": "strategy",
+    "title": "AI Is the Wrong Tool for Parsing Employee Feedback",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zWUtVU3NEX2d6WHkwMGE2dFVpV01TeDMzdVFHcUZOeTlGMmNhYlVBdFk5a3A0QnJjaTdERVFLbm1LVk9UWFhEU1F1ZDctRzJEU016clhYd1N2TGtqdTZ3UnJtYks2anQ1dVYtYVp5RDhRX3VPQlRUaWFaTEtXdTA?oc=5",
+    "date": "2026-12-14",
     "excerpt": "",
-    "titleZh": "週報導讀：20261212下週前瞻",
-    "takeaway": "提供下週市場與產業走向概覽，協助決策者提前佈局。"
+    "titleZh": "AI 不是解析員工回饋的好工具",
+    "takeaway": "警示企業過度依賴 AI 解析員工意見，可能忽略情感與語境，影響人力資源決策。"
   },
   {
-    "source": "大叔美股筆記",
-    "group": "tw",
-    "title": "週報導讀：20261211本週資金板塊",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tNHNIREJYbFNEQ0VMYjJiX0hjd0tzaDRsNVBpV2h5T1ExTDcwbnFiRTQ2aVBlS1cxRUxrQndjaWEzdGVYbUpGSEU1czkyQ1pDN2tpSlJZMGFpYXRlZmotQQ?oc=5",
-    "date": "2026-12-13",
+    "source": "Harvard Business Review",
+    "group": "strategy",
+    "title": "Is Fear Undermining Your AI Transformation?",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00NTJvNTB2Yy02T3B0ZkdIcmJpQk1oVTRlaWRwWjZ0WWN3ZUl2THBDT2dGUWZFSUdwVFZiLUZXSlNmcWM1dzBacVViMTVEZUt5ZWxIbjRpV1ZXVFZDTi1iZnR0NnB2UlZSdURYQTVOVmxDQXhX?oc=5",
+    "date": "2026-12-14",
     "excerpt": "",
-    "titleZh": "週報導讀：20261211本週資金板塊",
-    "takeaway": "回顧本週資金流向，揭示投資者偏好與風險偏好變化。"
+    "titleZh": "恐懼是否削弱你的 AI 轉型？",
+    "takeaway": "指出組織對 AI 的恐懼會阻礙導入，建議以透明與教育降低阻力。"
   },
   {
     "source": "Harvard Business Review",
@@ -102,88 +122,68 @@ window.CD.market = [
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsTlBnU1czLVRsVWhYTklYQmpaM3U0YjVXWGgzUHZIYXZqSEhHcUM4Tk8wY2EzN0RLWVVGYmhobWFlWkQ0dzIxbzJUdmlDb25mMzFyQURxUjVhb19vOEVGdEN0OXFadTE1YW5WWlhsN2taOEJLWURFU3N1dWJSZw?oc=5",
     "date": "2026-12-12",
     "excerpt": "",
-    "titleZh": "使用「法醫式引用」招聘合適領導者",
-    "takeaway": "倡導精準引用驗證，提升領導者甄選的科學性與可靠度。"
-  },
-  {
-    "source": "Harvard Business Review",
-    "group": "strategy",
-    "title": "Which Risks Deserve Your Attention?",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LSnJGNjJwQ21xLVhjRmhFUHF4UnF2TzJ2WGp6QVBqakJYYUlDcVRhQ3kyTUNad1JSbmZoWVZGcXQzcF9pbjNzc19WSDdRNl9CbFlmdkNmaHF6aFYyTEdfd0FnVnZrRjYwMnc?oc=5",
-    "date": "2026-12-11",
-    "excerpt": "",
-    "titleZh": "哪些風險值得你關注？",
-    "takeaway": "聚焦高衝擊風險，協助企業聚焦資源於關鍵防範。"
-  },
-  {
-    "source": "Harvard Business Review",
-    "group": "strategy",
-    "title": "Why Aren’t Activist Investors Targeting Nvidia?",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84aFg3WmotM3ViY2ZRRzdCSDJEVkplc1ZiMzZ4TFE4SThGZjktTzA2NW44Z0plWEIwdjhqWjRUc0ZhZDVQRXdJQ0dtVGs3ZV9DX1VIengyX1Z1eElKbVNJalFhV2F5clQzRGgwd3NUbktDd0JrM2FVbA?oc=5",
-    "date": "2026-12-11",
-    "excerpt": "",
-    "titleZh": "為何激進投資者不盯上 NVIDIA？",
-    "takeaway": "分析NVIDIA的治理與估值，說明激進資金暫緩介入的原因。"
+    "titleZh": "使用「法醫式參考」聘請合適領導者",
+    "takeaway": "提出以深度背景驗證方式甄選領導人才，提升組織決策品質。"
   },
   {
     "source": "Business Insider",
     "group": "strategy",
-    "title": "World's largest economy faces double hit as Canada targets C$70 billion trade with India and Africa's largest economy turns to China and Europe",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbWU1bE82cUVrNms1NUFBY0ZlNjJTb1VhTDZRYTNzRTdNX3N0NHp3VzVBcmpld3NMTm84ZEVPVmY4MFNoMDA5UXRJUUY4Sk9XS3o2Y3F1d3RTN3dQV25sZTJSVTlyTGFUSEJXbVVuUDE3OXJEeEpsVjUwd2NxazFURjViUDI1WkZXLWZITzVRcnB1QkxRQzVyOURaRUhoX3EtdHl3X1VTaFNLaHpqN2VPWTY3YUNsOTZOLWptRVhNTTVDQV9sWEx5WXp3WVlIZzF6cmxQVVNB?oc=5",
+    "title": "After 60 cruises, there are 4 rooms I always avoid booking and 4 I totally swear by",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDlxQmhGTmZhX2NKM2ZrZjdjVnFObE81WlEwU3ljbmd3ZHlqV3ZwZWdfYlloMFVUQUUwLWxNMk0tTWw0OW11R2hXTlVNMTBONGcwT0tia0NUSXRlTkNTODI1ZTJiNHR2U0Yta0F2THgyVTMwbGxvVE04VWhmLU5PUEk3azM1bFpBUG5uSUNDcmVOT0F4N1RaOTFnUXNzemdUUXBZ?oc=5",
     "date": "2026-12-14",
     "excerpt": "",
-    "titleZh": "全球最大經濟體雙重衝擊：加拿大針對與印度貿易 700 億加元，非洲最大經濟體轉向中國與歐洲",
-    "takeaway": "貿易政策變動重塑全球供應鏈，企業需重新評估市場與合作夥伴。"
+    "titleZh": "60 次郵輪體驗後，我永遠不會預訂的 4 間房型與必訂的 4 間房型",
+    "takeaway": "分享郵輪房型選擇實務，對旅遊業者與消費者提供服務優化建議。"
   },
   {
     "source": "Business Insider",
     "group": "strategy",
-    "title": "Terence Tao says humanity is no longer the center of the intellectual universe",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYW1DZkRHdmVXNU41aGgxOUdmMGZPZjIyNnNJNTZPbzQzMXJpNm9ONEhEbUthT3FkTldmby1nTkJDYUdLYXM3ZlhyOTVHZkpMOW1SSmo4ZjJoT3JzVzlscW45a2M0WlYwSkhtdGEzVFNxcXZaU2ZGQmZrQnlnS0hQUE9vUzJ1YTA?oc=5",
+    "title": "Dario Amodei talks to his horse. He's not the first CEO to seek advice from a pet.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0RJcHlKcmEzMXFUM2NzblN0aHpxNVdtU1FXbk5RQk0xay1pYk5abGhZRnhIQW1Vd0Rjb09xbWM0MFdtU1JmTE5TdTdMal9IRm5fdnJTd0FsVHk5YWlYc0JBdTRvUTVmLXNCQnZ0MWFQQVN4dG0wWWpCZHZmWXBmT2VBQUdaSkxWNFJwMUYyTElMb05iVFItUVkyMTZZdXlZZnc?oc=5",
     "date": "2026-12-14",
     "excerpt": "",
-    "titleZh": "陶哲軒說人類不再是智力宇宙的中心",
-    "takeaway": "提醒科技與AI發展可能改寫人類在創新生態的角色。"
+    "titleZh": "Dario Amodei 與他的馬對話：首位向寵物尋求建議的 CEO",
+    "takeaway": "以輕鬆案例說明領導者尋求非傳統靈感來源，提醒創新思維可跨界。"
   },
   {
     "source": "Business Insider",
     "group": "strategy",
-    "title": "After facing a $1.8 billion funding crisis, UK universities challenge visa crackdown as refusal rates for interviewed applicants from Nigeria, India and Nepal reach up to 92%",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0Q4a1B3RGZNYnMyMlZWcUtpS0JvMXdXZWcycVVNSFNsVFNyZnFEVUdqV0VwZE5YR3BFWWhMVlpjU2M0ZU5ZMG9laE9zaXlsUDdXa3ZwM0VmdGlNR0x4Vi1VajVpaG5pMXAtYUo3NjNqaUFEMXlRTHRkOFhZMDEzbmUwTHdCTjE4WVNwVk1oSU9FOHpLZ3lOX3dtWTBQT2VIeFlja0VlSUFtNHp0b2VtZ05DbmhuSzJDV2ozN2tQMGVJTklLUlA5WkU3enBRRVdNTWc?oc=5",
+    "title": "The 10 hottest housing markets in 2027",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tY1FYY0VOZW8xbmJaMWw4cmtSMnNPdldOcXNZMmJObzBqME1DQnZ3SzBLRTRGRDVTZFJJRmR2QTd0Sm5yRFFfc1RBNWdHSkY2cXpscUx3d1JtUmNLNFoyR0o4ZHdjY3N6aUNRbTFmaTVfellTczBwZTktc2s?oc=5",
     "date": "2026-12-14",
     "excerpt": "",
-    "titleZh": "英國大學面臨 18 億美元資金危機，挑戰簽證打壓，尼日、印、尼泊爾申請者拒簽率高達 92%",
-    "takeaway": "簽證政策影響國際人才流動，教育與研發機構需調整招募策略。"
+    "titleZh": "2027 年最熱的 10 大住宅市場",
+    "takeaway": "列出未來住宅需求增長區域，對房地產投資與建築業者具參考價值。"
   },
   {
     "source": "Fast Company",
     "group": "strategy",
-    "title": "National housing market inventory finally hits important threshold—and here’s where",
-    "link": "https://www.fastcompany.com/91657257/housing-market-inventory-finally-hits-important-threshold-and-heres-where",
-    "date": "2026-12-13",
-    "excerpt": "Want more housing market stories from Lance Lambert’s ResiClub in your inbox? Subscribe to the ResiClub newsletter . Nationally aggregated inventory is up +8.3% on a year-over-year basis between November 30, 2025, and…",
-    "titleZh": "全國住宅市場庫存終於突破重要門檻——詳情在此",
-    "takeaway": "住宅庫存上升顯示供需趨緩，房地產開發商需調整建案節奏。"
+    "title": "Anthropic’s first share lockup period is expiring: What it means for ANT stock",
+    "link": "https://www.fastcompany.com/91657690/anthropic-lockup-period-timeline-first-expiry-date-ant-stock-impact",
+    "date": "2026-12-14",
+    "excerpt": "Tomorrow marks the most significant milestone for shareholders in Anthropic, PBC (Nasdaq: ANT) since the Claude maker began publicly trading on November 19. On Tuesday, December 15, the AI company’s first lockup period…",
+    "titleZh": "Anthropic 首次限售期到期：對 ANT 股價意味何在？",
+    "takeaway": "限售期結束可能釋放大量股份，短期內對股價波動產生壓力，投資人需留意供需變化。"
   },
   {
     "source": "Fast Company",
     "group": "strategy",
-    "title": "Stop protecting high-performing bullies",
-    "link": "https://www.fastcompany.com/91655264/stop-protecting-high-performing-bullies",
-    "date": "2026-12-13",
-    "excerpt": "When I was working as a paralegal at my first job, I got a daily dose of abuse from a star attorney I’ll call Kellianne: being called stupid and incompetent, being screamed at well within earshot of the whole hallway,…",
-    "titleZh": "停止保護高績效霸凌者——職場霸凌案例分享",
-    "takeaway": "揭露職場權力濫用，企業文化建設需加強防範與介入機制。"
+    "title": "16 AI mistakes that changed how leaders work",
+    "link": "https://www.fastcompany.com/91654293/16-ai-mistakes-that-changed-how-leaders-work",
+    "date": "2026-12-14",
+    "excerpt": "In the race to embrace artificial intelligence , leaders have learned that not everything goes according to plan. In some cases, the AI use didn’t include a clear plan or the necessary guardrails. For others, the…",
+    "titleZh": "16 個改變領導者工作方式的 AI 錯誤",
+    "takeaway": "總結 AI 導入失敗案例，提醒領導者規劃清晰目標與防護機制。"
   },
   {
     "source": "Fast Company",
     "group": "strategy",
-    "title": "Overwhelmed by AI? Start with these 3 time-saving tricks",
-    "link": "https://www.fastcompany.com/91657295/overwhelmed-by-ai-start-with-these-3-time-saving-tricks",
-    "date": "2026-12-13",
-    "excerpt": "If you’re an AI super user, this post isn’t for you. Carry on with writing those prompts and running those tasks. But if you are constantly hearing about AI and have no idea where to begin, you’re in the right place. As…",
-    "titleZh": "被 AI 壓力淹沒？先從這 3 個省時技巧開始",
-    "takeaway": "提供實用 AI 工作流技巧，幫助企業提升員工效率與接受度。"
+    "title": "The hidden peer knowledge in government",
+    "link": "https://www.fastcompany.com/91656567/the-hidden-peer-knowledge-in-government",
+    "date": "2026-12-14",
+    "excerpt": "In my years of partnering with hundreds of nonprofits and state and local agencies, a counterintuitive truth has emerged: Some of the most important knowledge in government has never been written down. But artificial…",
+    "titleZh": "政府隱藏的同儕知識",
+    "takeaway": "指出政府內部未被正式記錄的知識資源，建議透過 AI 挖掘與共享提升公共服務效率。"
   },
   {
     "source": "TechCrunch",
@@ -192,8 +192,8 @@ window.CD.market = [
     "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
     "date": "2026-12-14",
     "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "titleZh": "2027 年，蘋果或推出智慧眼鏡與多款 iPhone",
-    "takeaway": "預測蘋果新產品線，提示供應鏈與配件廠商提前備貨與研發。"
+    "titleZh": "2027 年 Apple 可能推出智慧眼鏡與多款 iPhone",
+    "takeaway": "預測 Apple 產品線擴張，暗示硬體創新與生態系統整合將持續驅動市場。"
   },
   {
     "source": "TechCrunch",
@@ -202,8 +202,8 @@ window.CD.market = [
     "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
     "date": "2026-12-14",
     "excerpt": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-    "titleZh": "現在最適合交友的 App 推薦",
-    "takeaway": "列出新興社交應用，對行銷與用戶行為分析提供新切入點。"
+    "titleZh": "現在最適合交友的 App 推介",
+    "takeaway": "整理交友應用功能與市場趨勢，對社交平台開發者提供產品方向參考。"
   },
   {
     "source": "TechCrunch",
@@ -212,28 +212,38 @@ window.CD.market = [
     "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "date": "2026-12-14",
     "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "titleZh": "Claude 用戶最大需求是 AI 安全",
-    "takeaway": "用戶關注 AI 安全性，企業在產品設計上需加強風險控制。"
+    "titleZh": "Claude 使用者最大需求是 AI 安全",
+    "takeaway": "用戶最關心 AI 安全性，提示開發商在產品設計時須加強防護與透明度。"
   },
   {
     "source": "The Verge",
     "group": "tech",
-    "title": "Justice made more music for GTA VI than the rest of their albums combined",
-    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "title": "The best games of 2026",
+    "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
     "date": "2026-12-14",
-    "excerpt": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI,…",
-    "titleZh": "Justice 為 GTA VI 作曲，音量超過其全部專輯",
-    "takeaway": "大型遊戲音樂合作提升品牌曝光，顯示娛樂與音樂跨界商機。"
+    "excerpt": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible…",
+    "titleZh": "2026 年最佳遊戲盤點",
+    "takeaway": "回顧年度熱門遊戲，顯示娛樂產業創新與玩家需求的變化。"
   },
   {
     "source": "The Verge",
     "group": "tech",
-    "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-    "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-    "date": "2026-12-13",
-    "excerpt": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
-    "titleZh": "Nintendo Switch 2 Sports Resort 捆綁組合聖誕特惠 30 美元",
-    "takeaway": "節慶促銷刺激主機銷售，零售商可利用捆綁策略提升營收。"
+    "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+    "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+    "date": "2026-12-14",
+    "excerpt": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing…",
+    "titleZh": "Xbox 解除因 GTA VI 成就而觸發的禁令",
+    "takeaway": "說明平台對玩家言論審查的調整，反映遊戲公司在社群管理上的政策變化。"
+  },
+  {
+    "source": "Wired",
+    "group": "tech",
+    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+    "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "date": "2026-12-14",
+    "excerpt": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+    "titleZh": "你的 AI 員工掙扎中？試著說「我愛你」",
+    "takeaway": "探討情感化互動對 AI 助手效能的影響，提示企業可用正向語言提升 AI 表現。"
   },
   {
     "source": "Wired",
@@ -242,18 +252,18 @@ window.CD.market = [
     "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
     "date": "2026-12-12",
     "excerpt": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-    "titleZh": "是時候讓 Nvidia 成熟——好壞皆有",
-    "takeaway": "指出 Nvidia 內部流程老舊，提醒投資者關注治理與執行效率。"
+    "titleZh": "是時候讓 Nvidia 成熟了——好壞皆有",
+    "takeaway": "批評 Nvidia 內部流程落後，提醒投資者關注公司治理與執行力。"
   },
   {
-    "source": "Wired",
+    "source": "Springwise",
     "group": "tech",
-    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-    "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-    "date": "2026-12-11",
-    "excerpt": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-    "titleZh": "美國與中國晶片戰的真正問題被 Nvidia 風景掩蓋",
-    "takeaway": "聚焦晶片禁運背後的戰略議題，企業需評估供應鏈合規風險。"
+    "title": "AI framework for generating digital twins",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRXNXT29iLVN1V1Q3ZzlqRm9EQlNuN1ppXzlKa05PT1E3SDNHZ2EySU10dUdYVVptNlEyb3JNQWVZZXFYNDJnVFljMjQ5NFhTQnRpeWY2WkdrOVBId0tYeHNZbDEyeF9BdXlTWEpzcW15X0F0WGNsTm5yZW1FRVVhdC1CR2NTSW8wRk5Jd21TVXU5cGxL0gGgAUFVX3lxTE5Qa3B1Q3dVVVhFd1VFX2FhQjJ3VF96cDFpZTBvaVBnR0RZQ3dwWDVRcEhVR3g3LUg0amJYdnB4SjZCLXJfYlJDWXhwWThzOVFrV1VmTHVwTnZoSmdiWkcxMkI4a3U5Q1UxNVRPeFpUNkNxcFVmeVBiNU9uZGNLZmg5azEtU0IwYzZfTTh6WS1fbjRLTWJtWV90cEJXOVUxUFg?oc=5",
+    "date": "2026-12-14",
+    "excerpt": "",
+    "titleZh": "生成數位雙生的 AI 框架",
+    "takeaway": "介紹可快速建立數位雙生的 AI 工具，對製造與城市規劃有實務應用價值。"
   },
   {
     "source": "Springwise",
@@ -263,17 +273,7 @@ window.CD.market = [
     "date": "2026-12-11",
     "excerpt": "",
     "titleZh": "利用林業廢棄物的創新碳移除系統",
-    "takeaway": "新碳捕集技術提供環保與商業雙贏的可能性。"
-  },
-  {
-    "source": "Springwise",
-    "group": "tech",
-    "title": "Autonomous robotic systems for ocean operations",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmJRNEVaNU9xazRGMFZwa2NsRmZCbzZPcDI2bTJFVzVWTkdXbVNvYTI3UHVaa2l0M1pveTZjMHVPX2pwT2Jmc0R5YjFlTVk5WXk0WjBWREdsZU9rcjZ4UEV4bDdoVDlGWkVGLUh0dzE3bnVGSFFRQ3BKd2ZWZUpWeHJyNENoZUk1WFF3SHFrVHpVUldPcUVRMTVESDbSAagBQVVfeXFMUGlBeGplQTlFOTFzYVFEVzdYbVpBMXQwalF1SlNudFo2LVp6d3R6aFoxV1F6anRfd2sxdTBsVU16R1p3aW1GRGtoWFppajNQcjZJbHYtZENDX0YtRzdSRjByUnBDZXl2ek02cWhlUGxNb2JTdXp5WnB6R1FDcWFrcjVlSVVIWVZtQXdla0kzYWVoRlY2QmsyNzg2VEFYVTRXQmNGbkQta21a?oc=5",
-    "date": "2026-12-11",
-    "excerpt": "",
-    "titleZh": "海洋作業的自主機器人系統",
-    "takeaway": "自主海洋機器人開啟新興市場，物流與能源企業可探索應用。"
+    "takeaway": "提出以森林廢料減碳的新技術，為環保產業提供可行商業模式。"
   },
   {
     "source": "Lenny's Newsletter",
@@ -282,8 +282,8 @@ window.CD.market = [
     "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
     "date": "2026-12-13",
     "excerpt": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
-    "titleZh": "AI 不是萬能的對話——Jeff Patton 討論產品團隊的兩大關鍵",
-    "takeaway": "提醒產品團隊聚焦核心流程，避免過度依賴 AI 產出。"
+    "titleZh": "AI 不會改變的根本對話 | Jeff Patton",
+    "takeaway": "討論產品團隊應聚焦於問題解決而非工具，提醒 AI 不是萬能解藥。"
   },
   {
     "source": "Lenny's Newsletter",
@@ -292,8 +292,8 @@ window.CD.market = [
     "link": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
     "date": "2026-12-13",
     "excerpt": "Community Wisdom 309",
-    "titleZh": "社群智慧：升任主管後的迷惘、B2B 受訪者招募、LinkedIn 裁員貼文等討論",
-    "takeaway": "分享職涯與社群互動挑戰，提供領導者與 HR 實務參考。"
+    "titleZh": "社群智慧：升任主管後的沉沒感、B2B 受訪者招募、LinkedIn 裁員貼文等",
+    "takeaway": "彙整職場與行銷挑戰，提供社群成員實務建議。"
   },
   {
     "source": "HubSpot Blog",
@@ -303,7 +303,7 @@ window.CD.market = [
     "date": "2026-12-11",
     "excerpt": "Ask an AI tool to help you pick a standing desk, and it “thinks” and then delivers a list of options in what seems like a blink of an eye. But in reality, a lot is going on behind the scenes. Before it answers, AI tools…",
     "titleZh": "什麼是 query fan-out？AI 搜尋如何挑選資訊來源",
-    "takeaway": "解釋 AI 搜尋背後的資料分散機制，對行銷數據治理具啟示。"
+    "takeaway": "解釋 AI 搜尋背後的資料分散機制，對行銷人員使用 AI 工具提升內容品質有指引。"
   },
   {
     "source": "HubSpot Blog",
@@ -313,27 +313,27 @@ window.CD.market = [
     "date": "2026-12-11",
     "excerpt": "Texts get read fast, which makes them easy to get wrong. A solid SMS marketing strategy starts with permission and ends with proof that the messages paid off. This guide walks through each step, from consent to…",
     "titleZh": "SMS 行銷策略：從同意到轉換（2026）",
-    "takeaway": "提供 SMS 行銷全流程指南，協助企業提升訊息轉換率。"
+    "takeaway": "提供 SMS 行銷全流程指南，強調合規與成效測量的重要性。"
   },
   {
     "source": "Shopify Blog",
     "group": "growth",
-    "title": "How To Post on Instagram From PC: Photos, Stories, Reels (2026)",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Rd0FIT2tTWkV6ekdnS0ItX0FzSUpRckE5X2VhSy0yWkcxeUhBVmM0T09JSmg4NmxTVmRMRVNTcFZENXhPcTBhQlRPWEF6WEtMTEY2TUl2ZkJDaGdwN0pvb1NsYWI2X3VhbTJGVkZR?oc=5",
+    "title": "How To Collab Post on Instagram: Your Guide for 2027",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90VjBEZlNndnNnZDdqaHcxNjh2TlNrcUVNLXMzcmZpN3NNQlVqM3ppM2VmdVZyeGZDTERCaUl6VHZLZVI2RWFJdHJYT1YyMHhqMl8wZy1CYVFvbU5oZmZHa2xlSnhndWRtZ2pLdg?oc=5",
     "date": "2026-12-11",
     "excerpt": "",
-    "titleZh": "如何在 PC 上發佈 Instagram：照片、限時動態、Reels（2026）",
-    "takeaway": "教導品牌在多平台同步內容，提升社群曝光效率。"
+    "titleZh": "如何在 Instagram 合作貼文：2027 年指南",
+    "takeaway": "說明品牌與創作者合作的操作步驟，對社群行銷策劃有實務參考。"
   },
   {
     "source": "Shopify Blog",
     "group": "growth",
-    "title": "Agentic AI Tools Guide for Ecommerce Businesses (2026)",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uaXg2TzB0SHNRRE5yQlVmaHFwbDRWT0pyYkNZM05hcGtoRjJrbDA0bk1VLThZOEtmME1MMkI0OHFvcGRRNXhIXy1qTGFSS0IzbjlwVHRGZU0?oc=5",
+    "title": "What Is the Better Business Bureau? How the BBB Works (2026)",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tZ0IzWF9xSWhzWGEzMUZXNDdZZ0lkellwWkM3dy1NRTBqQ2xBS2FMQzF5S0lkT3JHaUFQYk1lUlV0cGZsUE9oMHJrZGxvVUVUc1cwaVE2VTBqelEzZlNka204bnF0c0dIZXRj?oc=5",
     "date": "2026-12-10",
     "excerpt": "",
-    "titleZh": "電商企業的主動 AI 工具指南（2026）",
-    "takeaway": "列出適用 AI 工具，幫助電商提升自動化與客戶體驗。"
+    "titleZh": "什麼是 Better Business Bureau？其運作方式（2026）",
+    "takeaway": "說明 BBB 的認證與投訴機制，協助企業建立信任與品牌形象。"
   },
   {
     "source": "Entrepreneur",
@@ -342,8 +342,8 @@ window.CD.market = [
     "link": "https://www.entrepreneur.com/building-a-business/stop-getting-frustrated-when-you-have-to-repeat-yourself-heres-why-the-greatest-leaders-do-it",
     "date": "2026-12-12",
     "excerpt": "Every leader also wears the \"chief repetition officer\" hat, like it or not. But there are a number of reasons why that's a good thing.",
-    "titleZh": "別因重複說明而沮喪——偉大領導者為何會重複",
-    "takeaway": "說明重複溝通是領導必備技巧，提升團隊一致性。"
+    "titleZh": "別因重複說話而沮喪——偉大領導者為何會這樣做",
+    "takeaway": "指出領導者重複訊息是加深理解的策略，對管理溝通提供新視角。"
   },
   {
     "source": "Entrepreneur",
@@ -352,8 +352,8 @@ window.CD.market = [
     "link": "https://www.entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
     "date": "2026-12-12",
     "excerpt": "New analysis of 760 AI search responses shows backlinks, not Google rankings, drive AI citations.",
-    "titleZh": "我們分析了 760 筆 AI 搜尋答案：背後最重要的是什麼？",
-    "takeaway": "發現 backlink 而非排名影響 AI 引用，SEO 策略需調整。"
+    "titleZh": "我們分析了 760 筆 AI 搜尋答案：背後最重要的是反向連結",
+    "takeaway": "研究顯示 AI 引用更依賴反向連結而非傳統排名，對 SEO 與內容策略有啟示。"
   },
   {
     "source": "Entrepreneur",
@@ -363,26 +363,26 @@ window.CD.market = [
     "date": "2026-12-12",
     "excerpt": "You don't need staff or code to market a one-person business. Here's how to use ChatGPT to do the work of a full marketing team.",
     "titleZh": "如何把 ChatGPT 變成一人公司完整的行銷部門（無員工、無程式碼）",
-    "takeaway": "示範單人創業利用 ChatGPT 完成全方位行銷，降低成本。"
+    "takeaway": "提供利用 ChatGPT 完成行銷全流程的實作指南，適合個人創業者。"
   },
   {
     "source": "Small Business Trends",
     "group": "smb",
-    "title": "How to Write a Successful Business Plan From Start to Finish",
-    "link": "https://smallbiztrends.com/how-to-write-a-successful-business-plan/",
+    "title": "Adobe Premiere Mobile Adds Licensed Music From Universal and Warner",
+    "link": "https://smallbiztrends.com/adobe-premiere-mobile-adds-licensed-music-from-universal-and-warner/",
     "date": "2026-12-14",
-    "excerpt": "Learn how to write a successful business plan from start to finish, with clear steps to define your goals, research your market, and build a practical financial plan.",
-    "titleZh": "從頭到尾寫好商業計畫書的步驟",
-    "takeaway": "提供撰寫商業計畫的結構化指南，協助創業者獲得資金。"
+    "excerpt": "Adobe Premiere mobile is adding music from Universal and Warner, but the tracks are for personal, non-commercial use. Learn what small businesses need to know about music licensing.",
+    "titleZh": "Adobe Premiere Mobile 加入 Universal 與 Warner 授權音樂",
+    "takeaway": "說明新加入的授權音樂僅限個人非商業使用，提醒小型企業注意版權合規。"
   },
   {
     "source": "Small Business Trends",
     "group": "smb",
-    "title": "Commission vs. Salaried Sales Teams: Pros and Cons for Businesses",
-    "link": "https://smallbiztrends.com/commission-vs-salaried-sales-team-pros-and-cons/",
+    "title": "IBM and AWS Team Up to Securely Scale AI and Prepare for Quantum Risks",
+    "link": "https://smallbiztrends.com/ibm-and-aws-team-up-to-securely-scale-ai-and-prepare-for-quantum-risks/",
     "date": "2026-12-14",
-    "excerpt": "Explore the commission vs salaried sales team pros and cons to find the right compensation model for your business, sales goals, and budget.",
-    "titleZh": "佣金制與固定薪資銷售團隊：優缺點比較",
-    "takeaway": "比較兩種銷售激勵模式，幫助企業選擇最適合的團隊結構。"
+    "excerpt": "IBM and AWS launch a transformation group to help businesses modernize systems, securely scale AI agents, and prepare for quantum computing risks.",
+    "titleZh": "IBM 與 AWS 合作安全擴展 AI 並準備量子風險",
+    "takeaway": "兩大雲端巨頭聯手提供 AI 安全與量子防護服務，對企業數位轉型與風險管理具重大意義。"
   }
 ];
