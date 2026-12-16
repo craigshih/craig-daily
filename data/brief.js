@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "dayType": "OPEN",
-  "headline": "Craig，今天的節奏是輕鬆閱讀與思考，讓腦袋充電再出發",
+  "headline": "Craig，今天資訊滿載，先挑三篇重點文章來讀吧",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽市場快報，了解今天的宏觀動向"
+      "text": "喝杯咖啡，快速瀏覽今天的宏觀市場概況，為下午的研究做好鋪墊。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "抽時間閱讀選好的三篇文章，思考如何應用於你的研究"
+      "text": "安排時間深讀挑選的文章，做筆記，思考如何應用於你的碩士研究。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，寫下明天的學習目標，讓思緒更清晰"
+      "text": "整理筆記，寫下明天的閱讀計畫，讓知識沉澱。"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "《巴菲特的長勝價值》讀書筆記：巴菲特的投資方法，簡單卻不容易",
-          "text": "《巴菲特的長勝價值》提供投資思維框架，可啟發你在資產配置課題的分析（{src}）",
-          "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56d0IwWERGcnVTT1RUa0lKTk1LZko3ZUxkWkl6czEyQmQ5LWpMWmszbFZnVG43dGdrVE8yNndGdHZPeDc2NXFxV1FVSEFsLUpnTk5WSA?oc=5"
-        },
-        {
-          "title": "原型ETF與槓桿ETF的報酬與風險差多少？以QQQ、QLD、TQQQ為比較案例",
-          "text": "原型ETF與槓桿ETF比較案例，幫助你理解風險與報酬的關係，適用於金融模型實作（{src}）",
-          "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tTWtNaXI1ZWFTUlBhekNWTjFIR0NKOWd0RS0yWVQ0a1dDc25XMkVuNzB2MWN1TXNoMlIweEI0dnhzUlhFbk91UUdNY0JYM1J3NUI3cVFUZ05BaHBJZFEtTXRn?oc=5"
-        },
-        {
-          "title": "【展望 2027 系列六】供應鏈雜音不斷，傑文斯悖論正在鈍化？看懂 2027 AI 變現終局之戰！",
-          "text": "【展望 2027 系列六】解析 AI 變現終局，與你的 AI 研究方向高度相關（{src}）",
+          "title": "【MM一週盤前】聯準會再度升息一碼、上調點陣圖，本週歐、日、台央行接力上場！",
+          "text": "宏觀文章提供2027製造業趨勢，對你的產業分析很有參考價值。（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc3BqUDJsdmtLYk1td2VOcXlMVkd0enJvaUlWTVF3eDRPbWQzMm14TVlZZU1SaG52em82SDVmZEVYTE80X09kV245VklQT3NNQ2k0TGs2MFA1cXI3ZUNpQm1fV2xSQkNKOVNmdlVpZUlfSjJjSk5hOW1VUlZyZ2hCZmh3LUdoQThEdDc1WF91RFBHbUlTSDkwZUUycWlWNHdSZXhIaS1iN0JnTEdPNzVhYzFhYXVfMkd1bHFKVUlwc0VWeThHX0s2NVF3aHA2MnplcHFQSWM4cTJqTWxNM2xjakdUcHlsZ3FUcmtDa29mYjRObHZnbzgyUXFCNDFIMUc2RjVEYXJpS1hZZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSnhBY0JfZVdFd0tuMUVJcWRlVGxjWnlDX2U2Z1Q3ZkxJbGRob2VLbXVGa2tYSFg5TGMzbGJ2WGVvcGV5WlFJNFBHWHRHcWxNaUQ2UnlXcGFzOENBZkhjZ2N6em1ZNjFlblFGak8zbk9HTW8tT2N0aHpCcHQwWWpyUkpOdEVVV2lORTZwQnN2WlhMQUJDMzI5bG9fdl8xblByTkpoMnF2R1R6dUNHc2hpZThzSHhvNFVMRVRhQkxGN3MtOXgydjB1eGVDQjhtMldTc3RmMEo5SkZkVzBCMTdCd21SM0RWc1FtWjlFbDZTY1V3NGNVclpMTllVMWl5MWlCZ1N6MzU3M0pOOVBNblB2RjFwRG5rd0hhUy1hbDFSZFNJUXg0X1Q2dg?oc=5"
+        },
+        {
+          "title": "企業不能只採用AI，必須重新思考組織架構",
+          "text": "Harvard Business Review 探討組織架構與AI，能啟發你的管理與策略思考。（{src}）",
+          "srcLabel": "Harvard Business Review",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1PUXN0dWRsT0pBNXk5WWVsVEhmV0c5SVBqdHBVaE5qSWFpQUZWSE82OHRNZksweU1CZ1VUNDVpR0VDVDFlV0psTHUydVl2V2xrZ194WlZEd3VoVW1qWGdPZ0xGaVI5eVF2V1IzUE9IOEJCYnVxakdFcFNNWWdha250VC00WEJwYlZBZ1ZTTkZkMUk4S19iTU1R?oc=5"
+        },
+        {
+          "title": "Cyera籌資10億美元，專注代理人安全的資安新創估值200億",
+          "text": "TechCrunch 報導資安新創募資，讓你了解最新資安技術與市場動向。（{src}）",
+          "srcLabel": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "03:45"
+  "updated": "03:50"
 };
