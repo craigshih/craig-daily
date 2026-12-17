@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "dayType": "OPEN",
-  "headline": "Craig，今天資訊滿載，先挑三篇重點文章來讀吧",
+  "headline": "Craig，今天沒行程，先把握時間閱讀市場精選，充實知識。",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽今天的宏觀市場概況，為下午的研究做好鋪墊。"
+      "text": "利用清晨的清晰頭腦，快速瀏覽今日精選文章，挑出最感興趣的兩篇。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "安排時間深讀挑選的文章，做筆記，思考如何應用於你的碩士研究。"
+      "text": "深入閱讀選中的文章，做好筆記，思考如何應用於你的研究或課題。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，寫下明天的閱讀計畫，讓知識沉澱。"
+      "text": "整理筆記，寫下關鍵觀點，為明天的學習或討論做準備。"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "【MM一週盤前】聯準會再度升息一碼、上調點陣圖，本週歐、日、台央行接力上場！",
-          "text": "宏觀文章提供2027製造業趨勢，對你的產業分析很有參考價值。（{src}）",
-          "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSnhBY0JfZVdFd0tuMUVJcWRlVGxjWnlDX2U2Z1Q3ZkxJbGRob2VLbXVGa2tYSFg5TGMzbGJ2WGVvcGV5WlFJNFBHWHRHcWxNaUQ2UnlXcGFzOENBZkhjZ2N6em1ZNjFlblFGak8zbk9HTW8tT2N0aHpCcHQwWWpyUkpOdEVVV2lORTZwQnN2WlhMQUJDMzI5bG9fdl8xblByTkpoMnF2R1R6dUNHc2hpZThzSHhvNFVMRVRhQkxGN3MtOXgydjB1eGVDQjhtMldTc3RmMEo5SkZkVzBCMTdCd21SM0RWc1FtWjlFbDZTY1V3NGNVclpMTllVMWl5MWlCZ1N6MzU3M0pOOVBNblB2RjFwRG5rd0hhUy1hbDFSZFNJUXg0X1Q2dg?oc=5"
+          "title": "《巴菲特的長勝價值》讀書筆記：巴菲特的投資方法，簡單卻不容易",
+          "text": "巴菲特的長勝價值提供簡潔卻深刻的投資方法，對你的資產配置課題有啟發。（{src}）",
+          "srcLabel": "市場先生",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56d0IwWERGcnVTT1RUa0lKTk1LZko3ZUxkWkl6czEyQmQ5LWpMWmszbFZnVG43dGdrVE8yNndGdHZPeDc2NXFxV1FVSEFsLUpnTk5WSA?oc=5"
         },
         {
-          "title": "企業不能只採用AI，必須重新思考組織架構",
-          "text": "Harvard Business Review 探討組織架構與AI，能啟發你的管理與策略思考。（{src}）",
+          "title": "Nvidia的治理危機是董事會的警鐘",
+          "text": "Nvidia的治理危機揭示董事會風險管理，對科技公司治理研究很有參考價值。（{src}）",
           "srcLabel": "Harvard Business Review",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1PUXN0dWRsT0pBNXk5WWVsVEhmV0c5SVBqdHBVaE5qSWFpQUZWSE82OHRNZksweU1CZ1VUNDVpR0VDVDFlV0psTHUydVl2V2xrZ194WlZEd3VoVW1qWGdPZ0xGaVI5eVF2V1IzUE9IOEJCYnVxakdFcFNNWWdha250VC00WEJwYlZBZ1ZTTkZkMUk4S19iTU1R?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLa3M3MFJLbl9XLUVyc192VHNSb0xaVkwzNVU3eTdxZDRmbWJDRWoxU1FnMmUwWTFxQzRqZkF6LVRtNlR6ODNjXzRXU00xdzNzeGItMlFSYjI3U3RnRWdBNkpvZTQ3QXVENk5YSzdTb0VwMVdVUlhFT1FLUWF6Zw?oc=5"
         },
         {
-          "title": "Cyera籌資10億美元，專注代理人安全的資安新創估值200億",
-          "text": "TechCrunch 報導資安新創募資，讓你了解最新資安技術與市場動向。（{src}）",
+          "title": "TikTok因「上癮設計」被歐盟罰200億美元",
+          "text": "TikTok因上癮設計被罰巨額，說明數位平台監管趨勢，對你的數位經濟課題有幫助。（{src}）",
           "srcLabel": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+          "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "03:50"
+  "updated": "00:25"
 };
