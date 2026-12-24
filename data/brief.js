@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "dayType": "OPEN",
-  "headline": "Craig，今天沒行程，放輕鬆閱讀市場新知",
+  "headline": "Craig，今天沒行程，放鬆閱讀市場新知，掌握趨勢",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽最新科技與金融動態，為一天定調。"
+      "text": "喝杯熱咖啡，快速掃過 3 篇精選文章，讓腦袋暖起來"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "挑選一兩篇感興趣的文章深入閱讀，順便記下關鍵觀點。"
+      "text": "稍作休息後，挑一篇深度報導細讀，做筆記整理重點"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，思考如何把今天的資訊應用到研究或課題上。"
+      "text": "關掉螢幕，散步或看本，讓大腦消化今天的資訊"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "比特幣網路升級？能否抵禦 AI 與量子電腦威脅？",
-          "text": "比特幣升級探討 AI 與量子威脅，對區塊鏈安全研究很有啟發。（{src}）",
+          "title": "比特幣網路升級？能否抵禦 AI 和量子電腦威脅？",
+          "text": "比特幣升級討論連結你的區塊鏈課題，值得關注（{src}）",
           "srcLabel": "市場先生",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MS3hMaW9VUnFWbGFVOThwUmpkV3RaRjNUWHJKa1QwdDVzVUI4N3ZQMVc3enFXU2hJRndMWXgxM3RHVnlESUJmTkFTTnZleE5sbGRSYm15Y3psUQ?oc=5"
         },
         {
-          "title": "勞保與勞退差別在哪？最新請領年齡、資格與退休金試算一次看",
-          "text": "勞保與勞退差異與退休金試算，提供未來職涯規劃與財務管理的實務參考。（{src}）",
-          "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LMGZZSElwNjBiaUx3d1BDbjdPVGhaVE5iSlB0N21fQWhDeXZfcXQ0cVdEcHhPSm1qeWdBRTNxY3BhaFhNZXZSa3lMS2xfczM0Vmc?oc=5"
+          "title": "【精簡版】美股大反攻：熊市反彈，還是新一輪多頭的起點？聖誕節前，我們該如何布局 2027 年？",
+          "text": "美股大反攻提供投資與宏觀分析視角，對金融研究有啟發（{src}）",
+          "srcLabel": "大叔美股筆記",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ZXZxTFFGVzdFZURqVUVfalA2OG1EclQwVlhXWXF1ZXc1Umh3QXhhbUZiQ1A1Rm5yTHhnNV9Zc3dRVTdVRERIWTVjQWNPX1VWcjhWLWpqNFQtVWc?oc=5"
         },
         {
-          "title": "Cloudflare 12 月遭 AI 駭客攻擊呼叫量暴增 3,000%——AI 駭客興起",
-          "text": "Cloudflare AI 駭客攻擊案例，說明資安新威脅，對資訊安全課題很有幫助。（{src}）",
-          "srcLabel": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          "title": "微軟如何修復 Copilot，為何情境比更聰明的模型重要",
+          "text": "微軟 Copilot 修復說明揭示 AI 應用與模型重要性，貼合你的 AI 研究（{src}）",
+          "srcLabel": "Lenny's Newsletter",
+          "link": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "01:10"
+  "updated": "01:05"
 };
