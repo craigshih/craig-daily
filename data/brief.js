@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "dayType": "OPEN",
-  "headline": "Craig，今天沒行程，放鬆閱讀市場新知，掌握趨勢",
+  "headline": "Craig，今天沒行程，輕鬆閱讀市場精選，為下週研究充電",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯熱咖啡，快速掃過 3 篇精選文章，讓腦袋暖起來"
+      "text": "先喝杯咖啡，挑一篇市場文章快速瀏覽，暖身腦袋。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "稍作休息後，挑一篇深度報導細讀，做筆記整理重點"
+      "text": "深入閱讀挑選的兩篇重點，做筆記，思考如何應用於你的穩定幣研究。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "關掉螢幕，散步或看本，讓大腦消化今天的資訊"
+      "text": "放鬆一下，回顧今天的筆記，列出明天可能要追蹤的議題。"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "比特幣網路升級？能否抵禦 AI 和量子電腦威脅？",
-          "text": "比特幣升級討論連結你的區塊鏈課題，值得關注（{src}）",
+          "title": "2027電子支付排名：5大行動支付特色及介面介紹",
+          "text": "[0] 電子支付趨勢可提供你未來金融應用的案例參考。（{src}）",
+          "srcLabel": "市場先生",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Wd2FjZ3FicFpkYTQzdUJ2dTVKTEdxZHVhSG5GMlZ6VXprcTRib09fSlU3bHhFcnVqZTJObVdzTi1zVGpEZlI3SzByQ1BENFVYa0x1T01uQVlzNUphVXc?oc=5"
+        },
+        {
+          "title": "比特幣網絡升級？能否抵禦AI和量子電腦威脅？",
+          "text": "[2] 比特幣升級討論與AI、量子威脅，直接切入你關注的區塊鏈安全。（{src}）",
           "srcLabel": "市場先生",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MS3hMaW9VUnFWbGFVOThwUmpkV3RaRjNUWHJKa1QwdDVzVUI4N3ZQMVc3enFXU2hJRndMWXgxM3RHVnlESUJmTkFTTnZleE5sbGRSYm15Y3psUQ?oc=5"
         },
         {
-          "title": "【精簡版】美股大反攻：熊市反彈，還是新一輪多頭的起點？聖誕節前，我們該如何布局 2027 年？",
-          "text": "美股大反攻提供投資與宏觀分析視角，對金融研究有啟發（{src}）",
-          "srcLabel": "大叔美股筆記",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ZXZxTFFGVzdFZURqVUVfalA2OG1EclQwVlhXWXF1ZXc1Umh3QXhhbUZiQ1A1Rm5yTHhnNV9Zc3dRVTdVRERIWTVjQWNPX1VWcjhWLWpqNFQtVWc?oc=5"
-        },
-        {
-          "title": "微軟如何修復 Copilot，為何情境比更聰明的模型重要",
-          "text": "微軟 Copilot 修復說明揭示 AI 應用與模型重要性，貼合你的 AI 研究（{src}）",
-          "srcLabel": "Lenny's Newsletter",
-          "link": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+          "title": "【MM一週盤前】各大央行接力升息，ORCL與MU財報透隱憂，本週關注美國PCE！",
+          "text": "[5] MM一週盤前彙整央行動向與財報，幫助你掌握宏觀環境。（{src}）",
+          "srcLabel": "MacroMicro 財經M平方",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVmFVb2ZvbUxaZ0lEaFpjZXAzcWZnWWlVVS1Pa1hFYjM0M05HRU5ZXzZvWU1aYnhHbVhKMk14TU5YQnRwblNsYTJJdjAtYU04QW9mMzRNUTJqWWx3ZGVlWmt3bWNrcEFTQ3lvR1d1N0djbWtNaGlXSkZsTEJqcWJMaEFnbHRaSEhfdEt4cnJ3LTZSNVE1WTUybk5SM1hFZ3R4TFJTby1BTlFQWnVwZDQ5RjlzLXkzaVVhMzJ1Qi1FcGxfem5uMWNRb2dZZC1XMlMxVHBGVEVpOURHbnhQRHhhNFJHU0JJdldTdzZNX2FELW9lQXA5ekFmalRUcGRCb3ktZXdXSUdiazlKdUMxQWtzTWQ0T1cwRVVNTUVMX19NUk80cWVTWURrZg?oc=5"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "01:05"
+  "updated": "01:10"
 };
