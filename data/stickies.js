@@ -2,8 +2,20 @@
 window.CD = window.CD || {};
 window.CD.stickiesDb = "https://app.notion.com/p/ad81686b08fe4394ac4c3186529a85fe";
 window.CD.stickiesForm = "https://app.notion.com/p/ad81686b08fe4394ac4c3186529a85fe?v=3fb40356b27a8126a2ba000c12eb1e3e";
-window.CD.stickiesSynced = "2026-11-18 11:55";
+window.CD.stickiesSynced = "2026-12-26 23:25";
 window.CD.stickies = [
+  {
+    "text": "履歷素材區",
+    "note": "",
+    "tags": [
+      "生活"
+    ],
+    "color": "藍",
+    "link": "",
+    "pinned": false,
+    "date": "2026-12-26",
+    "id": "44240356b27a8006816dde4db9e22e77"
+  },
   {
     "text": "振躍參訪LL",
     "note": "",
