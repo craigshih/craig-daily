@@ -2,8 +2,20 @@
 window.CD = window.CD || {};
 window.CD.stickiesDb = "https://app.notion.com/p/ad81686b08fe4394ac4c3186529a85fe";
 window.CD.stickiesForm = "https://app.notion.com/p/ad81686b08fe4394ac4c3186529a85fe?v=3fb40356b27a8126a2ba000c12eb1e3e";
-window.CD.stickiesSynced = "2026-12-26 23:25";
+window.CD.stickiesSynced = "2026-12-29 04:25";
 window.CD.stickies = [
+  {
+    "text": "提案企劃書promot",
+    "note": "",
+    "tags": [
+      "訓練AI"
+    ],
+    "color": "紫",
+    "link": "",
+    "pinned": false,
+    "date": "2026-12-29",
+    "id": "44440356b27a8092830ce782abe2db3d"
+  },
   {
     "text": "履歷素材區",
     "note": "",
@@ -30,7 +42,6 @@ window.CD.stickies = [
     "text": "簡報美編prompt",
     "note": "",
     "tags": [
-      "靈感",
       "訓練AI"
     ],
     "color": "紫",
