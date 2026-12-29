@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "dayType": "OPEN",
-  "headline": "Craig，今天沒行程，先把目光投向2027經濟展望吧",
+  "headline": "今天無行程，放鬆一下，Craig，挑幾篇好文充實自己",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽今天的市場文章，挑出最關鍵的三篇。"
+      "text": "喝杯咖啡，快速瀏覽今天的市場文章，挑出感興趣的幾篇"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "閱讀挑選的文章，做筆記，思考如何應用於你的研究主題。"
+      "text": "找個安靜角落，深入閱讀選中的文章，做筆記"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，寫下明天的閱讀或寫作計畫，讓知識沉澱。"
+      "text": "整理筆記，思考如何應用於研究或課業，適度休息"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "展望 2027 系列九：反中鷹派抬頭，2027 中國經濟改革迎來期中考！",
-          "text": "第 4 篇解析中國經濟改革中期考驗，提供宏觀研究的最新視角。（{src}）",
-          "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORlFwSFNVbm1UdzI5ZmpPUTlpTHNyVVNILTVyZ2duNEVObjF3NWl1S1BmbUR6RTlMdnZxLTRRUjNpbFVYREpGMU5Scmx1OHptUThjOEh2TnJXVUNNem1RNGxIQnF3aWFhVVd2ZFVoX0NBNm9BVXhZQW1FSFlwQXh4UWRVTUg2N1Z6T3NDbDJJdFVGbi1RNjdBRWpNV0lxRkV2WENJM291aUYzc3pPLTJuSkpBWlVMZm5OTXg1R2JyanBWLTRITU1oU1ZjU1pBQzg4QVcyaVl0a2U?oc=5"
+          "title": "基金費用有哪些？一圖看懂基金手續費/管理費/保管費等費用",
+          "text": "基金費用全攻略，幫你了解投資成本，對財務分析課有幫助（{src}）",
+          "srcLabel": "市場先生",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uUW5XN1FFQVpLRGR1NzJUOU1MaXlfa1E4UVBvM1pxeDFzM2tHUXBnSGxLQ0liYTRZRXRKdUE2d1V0bGdxeFE?oc=5"
         },
         {
-          "title": "展望 2027 系列八：全球升息循環接近終點？2027 全球央行大解析！",
-          "text": "第 5 篇探討全球升息循環接近尾聲，對金融市場與資產配置有直接啟發。（{src}）",
-          "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQR1ppY3o2VFZmT0FoM1BRejdvQnpXdVhLWlV3d2NKb0ZINXZwMlBvaVR6TFlYV1FtcXdzanVfWmVfQVJsRHRTNk5tR2hRSkRmaE5HTGhtd18tU1FvNjRPUGpkZVBpT2JqRnI1MF9RcXlQcFQySDNfZTdScU1tVEhYM1Y4dUtEbUtBVHZscnRTZ2ptSmlUQ21oVV9PTVRocXRLRUJwVU5JMFZ5YVhBSjVfbmt0TFA0czBybEptTXZoX1RDb0ZHeV81WlNqMzYwUV9LUnN0RG55ZDNDZGFubUUzbzVRNldKSER6U0huRTYxSkJIS21pcVF4NHQ5RGVPN3hZZ2JR?oc=5"
+          "title": "AI 對 SaaS 公司的真正意義是什麼？",
+          "text": "AI 對 SaaS 的影響，連結你的 AI 研究與產業應用（{src}）",
+          "srcLabel": "Harvard Business Review",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqaWlVUl9WZldReWZqV2Y5Ql8wby11bm5jMkxQd2RYY1ZJek1JV0VCUnlqZ0FrYnVSbnBNZmVaeGpVVVdrSV94TWwxNml5UG92VnhJeXpmbjdiUHE1dDNYbDVFcEVkOTYtSEdvZ0x6Z09pNEg0dXc?oc=5"
         },
         {
-          "title": "OpenAI 發布路線圖：2027 年 AI 創業者的 5 大教訓",
-          "text": "第 18 篇揭示 OpenAI 2027 路線圖，對 AI 創業與技術趨勢的了解非常重要。（{src}）",
+          "title": "Nvidia 自 2023 以來最大的新創投資：從 AI 實驗室到機器人",
+          "text": "Nvidia 最新投資動向，提供 AI 硬體趨勢，對未來論文選題有啟發（{src}）",
           "srcLabel": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "04:40"
+  "updated": "01:50"
 };
