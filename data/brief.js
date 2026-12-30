@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "dayType": "OPEN",
-  "headline": "今天無行程，放鬆一下，Craig，挑幾篇好文充實自己",
+  "headline": "Craig，今天沒行程，放輕鬆好好吸收市場新知吧",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽今天的市場文章，挑出感興趣的幾篇"
+      "text": "喝杯咖啡，快速瀏覽 0、3、5 三篇文章，抓住關鍵概念"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "找個安靜角落，深入閱讀選中的文章，做筆記"
+      "text": "整理筆記，思考如何把文章觀點應用在你的研究或課題上"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "整理筆記，思考如何應用於研究或課業，適度休息"
+      "text": "放鬆一下，回顧今天的學習重點，為明天做好準備"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "基金費用有哪些？一圖看懂基金手續費/管理費/保管費等費用",
-          "text": "基金費用全攻略，幫你了解投資成本，對財務分析課有幫助（{src}）",
+          "title": "比特幣怎麼保管比較安全？冷錢包、熱錢包、交易所與ETF安全性比較（2026年版）",
+          "text": "比特幣保管方式全解析，對你的區塊鏈與金融安全研究很有幫助（{src}）",
           "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uUW5XN1FFQVpLRGR1NzJUOU1MaXlfa1E4UVBvM1pxeDFzM2tHUXBnSGxLQ0liYTRZRXRKdUE2d1V0bGdxeFE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXQTdGS2xnZ1Z1OTM0cmF4S1ZseXY2ZzBiMXJLVmwxM2RsWC1LSzBUQ3Q3UWZxQ3N2V2VPVWxUVWpybmdpRkVWQXpGOVlzVU5rSC04UklqRG8?oc=5"
         },
         {
-          "title": "AI 對 SaaS 公司的真正意義是什麼？",
-          "text": "AI 對 SaaS 的影響，連結你的 AI 研究與產業應用（{src}）",
-          "srcLabel": "Harvard Business Review",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqaWlVUl9WZldReWZqV2Y5Ql8wby11bm5jMkxQd2RYY1ZJek1JV0VCUnlqZ0FrYnVSbnBNZmVaeGpVVVdrSV94TWwxNml5UG92VnhJeXpmbjdiUHE1dDNYbDVFcEVkOTYtSEdvZ0x6Z09pNEg0dXc?oc=5"
+          "title": "三大循環同步趨緩，2027全年展望：利率與流動性成關鍵！",
+          "text": "三大循環同步趨緩，提供宏觀經濟趨勢的洞見，適合課題分析（{src}）",
+          "srcLabel": "MacroMicro 財經M平方",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOG9iTVdhQ2pNUTh2SVFaaGc4ek4yWmhjMHgtYWplMzNsN1FhV2c1MHhVZk5zU09IRjA0Snc1czJycF9BbFg3SjJZbWozTVdONm9ibUUydzFjYjZTMDgwZnlJb01tOXVqWThtS1AzNmlQX2IxNHhZMkd4VzU3bHd6ZmgtVVAtVDFkYXJkYTFZWkNoQldNUTNlbHF6YTVDTWpMX29PVllQU1haS2lkWFBnaEZCSVJtUDBKMktTMk9LRk1zMk5DNTh6UUgtc1lrc0dTZktfdHhwSGtCc3FUdjVjMWhHX05nS1pxckJNRk03aWdxRXBp?oc=5"
         },
         {
-          "title": "Nvidia 自 2023 以來最大的新創投資：從 AI 實驗室到機器人",
-          "text": "Nvidia 最新投資動向，提供 AI 硬體趨勢，對未來論文選題有啟發（{src}）",
-          "srcLabel": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+          "title": "中美貿易休戰延長半年，本週關注聯準會會議紀要！",
+          "text": "中美貿易休戰延長，關注美聯儲會議紀要，對國際金融政策研究關鍵（{src}）",
+          "srcLabel": "MacroMicro 財經M平方",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSVZRZU5XY3NjQkM4SUtMSWZnM2h0S04yeG1OY2c4QXZNZkVMTmZRU3hEYnZmZ2ZyX192SWpBRXpJUnk3aU5MX2FsUmNvYzhhQlQ2aFVRV2pDVnQzbENGVzJMVDdCQjY4T0tKUU5KbUtUa1RUZVBZY1M4dG9GV0xIX0l1LW9VeGQ3c2Rwd2NabWV6U2pZVEFHT0JSVW5YSWNjVU5QTHFFWFpqSmRJc2pGOWwtdWVUNmgzLXZCcUNiaG4tZHl6TTlybmFObmFkVGs1bVVHMkVub2FXck1hVVJfWmZydw?oc=5"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "01:50"
+  "updated": "01:30"
 };
