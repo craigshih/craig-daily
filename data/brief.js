@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "dayType": "OPEN",
-  "headline": "Craig，今天沒行程，放輕鬆好好吸收市場新知吧",
+  "headline": "今天沒事，Craig 可以輕鬆整理閱讀清單，充實自己。",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "喝杯咖啡，快速瀏覽 0、3、5 三篇文章，抓住關鍵概念"
+      "text": "喝杯咖啡，翻閱市場文章，挑出最關鍵的三篇。"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "整理筆記，思考如何把文章觀點應用在你的研究或課題上"
+      "text": "若有靈感，寫下讀後想法，順便整理筆記。"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "放鬆一下，回顧今天的學習重點，為明天做好準備"
+      "text": "放鬆一下，做點運動或看部輕鬆的劇，讓大腦休息。"
     }
   ],
   "needs": [],
@@ -45,22 +45,22 @@ window.CD.brief = {
       "title": "今天值得讀的",
       "items": [
         {
-          "title": "比特幣怎麼保管比較安全？冷錢包、熱錢包、交易所與ETF安全性比較（2026年版）",
-          "text": "比特幣保管方式全解析，對你的區塊鏈與金融安全研究很有幫助（{src}）",
-          "srcLabel": "市場先生",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXQTdGS2xnZ1Z1OTM0cmF4S1ZseXY2ZzBiMXJLVmwxM2RsWC1LSzBUQ3Q3UWZxQ3N2V2VPVWxUVWpybmdpRkVWQXpGOVlzVU5rSC04UklqRG8?oc=5"
-        },
-        {
-          "title": "三大循環同步趨緩，2027全年展望：利率與流動性成關鍵！",
-          "text": "三大循環同步趨緩，提供宏觀經濟趨勢的洞見，適合課題分析（{src}）",
+          "title": "三大循環同步趨緩，2027 全年展望：利率與流動性成關鍵！",
+          "text": "第 3 篇解析三大循環同步趨緩，對你研究宏觀經濟走勢很有幫助。（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOG9iTVdhQ2pNUTh2SVFaaGc4ek4yWmhjMHgtYWplMzNsN1FhV2c1MHhVZk5zU09IRjA0Snc1czJycF9BbFg3SjJZbWozTVdONm9ibUUydzFjYjZTMDgwZnlJb01tOXVqWThtS1AzNmlQX2IxNHhZMkd4VzU3bHd6ZmgtVVAtVDFkYXJkYTFZWkNoQldNUTNlbHF6YTVDTWpMX29PVllQU1haS2lkWFBnaEZCSVJtUDBKMktTMk9LRk1zMk5DNTh6UUgtc1lrc0dTZktfdHhwSGtCc3FUdjVjMWhHX05nS1pxckJNRk03aWdxRXBp?oc=5"
         },
         {
-          "title": "中美貿易休戰延長半年，本週關注聯準會會議紀要！",
-          "text": "中美貿易休戰延長，關注美聯儲會議紀要，對國際金融政策研究關鍵（{src}）",
-          "srcLabel": "MacroMicro 財經M平方",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSVZRZU5XY3NjQkM4SUtMSWZnM2h0S04yeG1OY2c4QXZNZkVMTmZRU3hEYnZmZ2ZyX192SWpBRXpJUnk3aU5MX2FsUmNvYzhhQlQ2aFVRV2pDVnQzbENGVzJMVDdCQjY4T0tKUU5KbUtUa1RUZVBZY1M4dG9GV0xIX0l1LW9VeGQ3c2Rwd2NabWV6U2pZVEFHT0JSVW5YSWNjVU5QTHFFWFpqSmRJc2pGOWwtdWVUNmgzLXZCcUNiaG4tZHl6TTlybmFObmFkVGs1bVVHMkVub2FXck1hVVJfWmZydw?oc=5"
+          "title": "2026 年近 190 家新獨角獸誕生 — AI 引發投資狂潮",
+          "text": "第 19 篇探討 AI 引發的獨角獸熱潮，提供創新創業的最新案例。（{src}）",
+          "srcLabel": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        },
+        {
+          "title": "預測市場最大賭注不是體育，而是永續合約",
+          "text": "第 23 篇預測永續合約將成為市場最大賭注，對金融永續議題的課題研究很有啟發。（{src}）",
+          "srcLabel": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "01:30"
+  "updated": "01:45"
 };
