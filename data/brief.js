@@ -2,9 +2,9 @@
 // 版型沿用 Claude 晨報（/morning）；公開網站不寫同學名字
 window.CD = window.CD || {};
 window.CD.brief = {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "dayType": "OPEN",
-  "headline": "Craig，今天沒行程，放鬆閱讀市場精選，為下週研究充電",
+  "headline": "Craig，今天沒行程，先放鬆心情，挑三篇市場文章好好閱讀吧",
   "terrain": [
     0.15,
     0.15,
@@ -27,15 +27,15 @@ window.CD.brief = {
   "acts": [
     {
       "time": "早上 – 中午 12 點",
-      "text": "先喝杯咖啡，翻閱第一篇挑選的文章，讓腦袋暖起來"
+      "text": "喝杯咖啡，快速瀏覽今天的市場文章標題，挑出最感興趣的三篇"
     },
     {
       "time": "下午 12 – 6 點",
-      "text": "稍作休息後，閱讀第二篇，思考其中的觀點如何應用在你的研究"
+      "text": "深入閱讀挑選的三篇，做筆記，思考如何應用在你的研究或課題上"
     },
     {
       "time": "晚上 6 點以後",
-      "text": "最後讀完第三篇，寫下三個關鍵啟發，作為明天的筆記"
+      "text": "整理筆記，寫下關鍵觀點，為明天的學術討論做好準備"
     }
   ],
   "needs": [],
@@ -46,21 +46,21 @@ window.CD.brief = {
       "items": [
         {
           "title": "【創辦人撰文】三大循環同步趨緩，2027 全年展望：利率與流動性成關鍵！",
-          "text": "[3] 探討2027年利率與流動性，直接關聯你在金融循環的研究主題（{src}）",
+          "text": "《三大循環同步趨緩，2027 全年展望》提供宏觀經濟走向，對你的金融模型很有參考價值（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOG9iTVdhQ2pNUTh2SVFaaGc4ek4yWmhjMHgtYWplMzNsN1FhV2c1MHhVZk5zU09IRjA0Snc1czJycF9BbFg3SjJZbWozTVdONm9ibUUydzFjYjZTMDgwZnlJb01tOXVqWThtS1AzNmlQX2IxNHhZMkd4VzU3bHd6ZmgtVVAtVDFkYXJkYTFZWkNoQldNUTNlbHF6YTVDTWpMX29PVllQU1haS2lkWFBnaEZCSVJtUDBKMktTMk9LRk1zMk5DNTh6UUgtc1lrc0dTZktfdHhwSGtCc3FUdjVjMWhHX05nS1pxckJNRk03aWdxRXBp?oc=5"
         },
         {
           "title": "【上線 11 週年】財經 M 平方創辦人給大家的一封信",
-          "text": "[4] 創辦人信件提供宏觀經濟觀點，可作為論文背景參考（{src}）",
+          "text": "《上線 11 週年》創辦人信件裡的觀點能啟發你對創業與資金配置的思考（{src}）",
           "srcLabel": "MacroMicro 財經M平方",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVo2REo1S3NxcjhmZGx4by1qR3ZEUzA2Ni1mT2hYUHU4YzR6QnBPUUZ6ak9ZR1FtdVVnWDNKMm1tbjEtT2E2enVLRXpnaFQ5TzhpN3Q4bnY1X1ZzRF9fSWx0MkRDcjVXRWZJelVuMlJDQ3B6SXRoTmoyZXRlNXVBVHNXOXBEeEtiUnhJLXdmVFl0cWhJbGVz?oc=5"
         },
         {
-          "title": "人工智慧",
-          "text": "[12] 人工智慧最新趨勢，對你的AI相關課題有啟發（{src}）",
-          "srcLabel": "Business Insider",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBORklrYmVicGlRNnFCUm5qbjlzNGFmN1MyazRPcWwzTUJHdFBsMUNKT3hCNFVYR1NReHF2bDROMWJaNG5GU0FqZXpaaTBjZWV3ZFh3UGg2cXFOcUlGQ1pibGNyRm5IMmRmSzFKbFhjR0V5Zw?oc=5"
+          "title": "【MM一週盤前】中美貿易休戰延長半年，本週關注聯準會會議紀要！",
+          "text": "《MM一週盤前》分析中美貿易與聯準會會議，直接關聯你的市場預測作業（{src}）",
+          "srcLabel": "MacroMicro 財經M平方",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSVZRZU5XY3NjQkM4SUtMSWZnM2h0S04yeG1OY2c4QXZNZkVMTmZRU3hEYnZmZ2ZyX192SWpBRXpJUnk3aU5MX2FsUmNvYzhhQlQ2aFVRV2pDVnQzbENGVzJMVDdCQjY4T0tKUU5KbUtUa1RUZVBZY1M4dG9GV0xIX0l1LW9VeGQ3c2Rwd2NabWV6U2pZVEFHT0JSVW5YSWNjVU5QTHFFWFpqSmRJc2pGOWwtdWVUNmgzLXZCcUNiaG4tZHl6TTlybmFObmFkVGs1bVVHMkVub2FXck1hVVJfWmZydw?oc=5"
         },
         {
           "title": "穩定幣與存款爭奪戰：動機事實與未解問題",
@@ -72,5 +72,5 @@ window.CD.brief = {
     }
   ],
   "generated": "ai",
-  "updated": "02:05"
+  "updated": "00:50"
 };

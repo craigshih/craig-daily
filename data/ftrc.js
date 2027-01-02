@@ -1,6 +1,6 @@
 // 政大金融科技研究中心最新消息：由 scripts/fetch_ftrc.py 每天自動產生，請不要手動改
 window.CD = window.CD || {};
-window.CD.ftrcUpdated = "2027-01-02";
+window.CD.ftrcUpdated = "2027-01-03";
 window.CD.ftrcNews = [
   {
     "title": "【臺灣證券交易所與政治大學】12/10論壇「氣候×自然×資本：雙COP後的臺灣資本市場新機遇」",
