@@ -1,7 +1,7 @@
 // Notion 筆記同步副本，由 node sync.js 從 fintech-hub/data/notes.js 產生，請不要直接改
 window.CD = window.CD || {};
 window.CD.notionDb = "https://app.notion.com/p/3f540356b27a80dc8592f8932e42dfd9";
-window.CD.notesSynced = "2026-10-24 14:44";
+window.CD.notesSynced = "2027-01-03 00:15";
 window.CD.notes = [
   {
     "id": "3d640356b27a805fac16f6576fe98e36",
@@ -260,7 +260,7 @@ window.CD.notes = [
     "pinned": false,
     "summary": "四堂課看懂區塊鏈如何改變金融",
     "created": "2026-10-19T11:41:53Z",
-    "updated": "2026-10-24T06:36:33Z"
+    "updated": "2026-11-13T12:01:01Z"
   },
   {
     "id": "40340356b27a809a92c8c2462afee958",
@@ -287,6 +287,39 @@ window.CD.notes = [
     "pinned": false,
     "summary": "超過八成金融機構已導入 AI，但效益多停在內部營運的效率提升、尚未改變商業模式；AI 採用速度快於監理，對抗式 AI 等新風險是業界與監理機關最關切的問題。",
     "created": "2026-10-24T05:45:21Z",
-    "updated": "2026-10-24T06:36:34Z"
+    "updated": "2026-10-24T07:23:46Z"
+  },
+  {
+    "id": "42140356b27a80959941d32d36d86e3d",
+    "url": "https://app.notion.com/p/42140356b27a80959941d32d36d86e3d",
+    "icon": "🧾",
+    "title": "可信 AI 經濟政策白皮書：臺灣的信任基礎建設與國際鏈結（Trustworthy AI Economy Whitepaper 2026）",
+    "domains": [
+      "payments",
+      "insurtech"
+    ],
+    "cross": true,
+    "type": "📚 領域筆記",
+    "course": "",
+    "sourceType": "📗 白皮書",
+    "sourceOrg": "",
+    "link": "",
+    "published": "",
+    "tags": [
+      "AI 金融",
+      "行動支付",
+      "開放銀行",
+      "台灣政策",
+      "監理法規"
+    ],
+    "uses": [
+      "📚 自學"
+    ],
+    "importance": "⭐⭐ 重要",
+    "status": "📖 閱讀中",
+    "pinned": false,
+    "summary": "AI 從「會回答」變成「會行動」之後，關鍵問題是代理替誰做事、被授權做什麼、做過什麼、能不能馬上停下來；臺灣前端身分驗證和後端資安都很強，缺的是把兩端接起來的「代理層」。",
+    "created": "2026-11-23T06:22:40Z",
+    "updated": "2026-12-29T08:30:06Z"
   }
 ];
