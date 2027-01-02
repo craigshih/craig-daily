@@ -4,37 +4,30 @@
 // grad：碩士生能不能參加（"可"／"優先"／"待確認"）；fintech：1–3，跟金融科技的關聯度
 // regEnd 有填的會顯示倒數，也會自動出現在私人行事曆；verify: true 代表二手資料，報名前請看官方公告
 window.CD = window.CD || {};
-window.CD.mentorsUpdated = "2026-11-02";
+window.CD.mentorsUpdated = "2027-01-03";
 window.CD.mentors = [
   {
     id: "osaas-counseling", cat: "商學院", name: "一對一職涯諮詢",
     org: "商學院 OSAAS", grad: "可", fintech: 3,
-    regStart: "2026-11-02", regEnd: "2026-12-11", when: "諮詢期間 11/15–12/12・每次 40 分鐘・商院 8F",
+    status: "tbd", when: "上學期已結束；下學期諮詢在 4–5 月，報名時間待公布・每次 40 分鐘",
     what: "政大商學院校友顧問一對一諮詢。報名後 3 個工作天內要到 818 室繳 300 元保證金，出席後退還；爽約會被停權。",
-    who: "郭信宏（蝦皮金流）、張喆（Microsoft 雲端與 AI，曾任職花旗）、傅肇弘（PIMCO）、李青洋（瑞銀）、許維浩（創投）、彭怡翔（Gogolook）、王任澤（Ogilvy 數據）",
+    who: "上學期顧問有郭信宏（蝦皮金流）、張喆（Microsoft 雲端與 AI，曾任職花旗）、傅肇弘（PIMCO）、李青洋（瑞銀）、許維浩（創投）、彭怡翔（Gogolook）、王任澤（Ogilvy 數據）",
     contact: "陳助教 02-2939-3091 #88826・osaas@nccu.edu.tw",
     link: "https://osaas.commerce.nccu.edu.tw/counseling"
   },
   {
     id: "cd-consultant", cat: "職涯中心", name: "業師諮詢面對面",
     org: "政大職涯中心", grad: "可", fintech: 1,
-    regEnd: "2026-11-06", when: "諮詢日 11/11 10:00–17:00・行政大樓・25 分鐘",
-    what: "免費一對一，每人限 1 場；爽約會被取消之後的資格。這一梯的業師沒有人標明金融背景。",
+    status: "tbd", when: "1 月上旬班表沒有開放時段，下一梯待公布",
+    what: "免費一對一，每人限 1 場；爽約會被取消之後的資格。",
     link: "https://cd.nccu.edu.tw/career_consultant"
   },
   {
-    id: "sinopac-fintech", cat: "校外", name: "永豐銀行金融科技創新競賽",
-    org: "永豐銀行", grad: "可", fintech: 3,
-    regEnd: "2026-11-04", when: "11/4（三）14:00–17:30・2–10 人一隊",
-    what: "能和永豐主管、評審交流並拿到回饋；最高獎金 5 萬，得獎可免書審參加永豐 MA/PA 徵選。報名截止日要看 Cake 頁面。",
-    contact: "osaas@nccu.edu.tw", link: "https://www.cake.me/campaigns/banksinopac-competition"
-  },
-  {
-    id: "ai-internship", cat: "職涯中心", name: "AI 課程實習「生成式 AI 應用專題」",
-    org: "政大職涯中心・應數系", grad: "可", fintech: 3, status: "tbd",
-    when: "115-2 說明會還沒公告（114-2 是 11/18 辦）・3 學分",
-    what: "企業出題、學生組隊做 AI 專案；114-2 合作企業有國泰金控、中國信託、富邦人壽、凱基。",
-    contact: "02-2939-3091 #63297／#63257", link: "https://cd.nccu.edu.tw/ai_course_internship"
+    id: "ai-internship", cat: "職涯中心", name: "AI 課程實習「生成式 AI 應用專題」115-2",
+    org: "政大職涯中心・應數系", grad: "可", fintech: 3,
+    regEnd: "2027-01-11", when: "1/11 前投履歷・1/15 前面試・1/18 前填志願・1/25 公告錄取・3 學分",
+    what: "企業出題、3–5 人一組做 AI 專案，2 月到 6 月。金融業有三家：中國信託「A2A × Agentic Payments」（5 名、遠距、無給薪、只看書審）、國泰金控「AI 知識萃取」（3 名、時薪 230 元、每週 24 小時）、全球人壽（3 名、每週 2.5 天）。另有研華（1/4 就截止）、和碩、Deloitte 等。履歷要照各職缺寫的方式投，不是都在平台上送出。",
+    contact: "02-2939-3091 #63298", link: "https://cd.nccu.edu.tw/ai_course_internship"
   },
   {
     id: "sinopac-2027", cat: "校外", name: "2027 第六屆永豐金控商業競賽",
@@ -53,15 +46,15 @@ window.CD.mentors = [
   {
     id: "taipei-youth", cat: "校外", name: "臺北青年職涯諮詢＋職涯進修補助",
     org: "臺北市青年局", grad: "可", fintech: 1,
-    regEnd: "2026-11-30", when: "補助每年 1/10–11/30 受理・申請前要先完成職涯諮詢",
+    regStart: "2027-01-10", regEnd: "2027-11-30", when: "補助每年 1/10–11/30 受理・申請前要先完成職涯諮詢",
     what: "18 到未滿 30 歲、設籍臺北市 6 個月以上；課程學費最高補助 1 萬元。",
     link: "https://www.yourator.co/articles/801?locale=en", verify: true
   },
   {
     id: "esg-internship", cat: "職涯中心", name: "ESG 跨領域實習課程",
     org: "政大職涯中心", grad: "可", fintech: 2, status: "tbd",
-    when: "3 學分・大三以上含碩士生",
-    what: "上一輪的金融業職缺是南山人壽。",
+    when: "115-2 職缺還沒公布・3 學分・大三以上含碩士生",
+    what: "上一輪有南山人壽、Deloitte、安侯永續、鴻海、華碩等職缺。",
     link: "https://cd.nccu.edu.tw/esg_course_internship"
   },
   {
@@ -93,17 +86,17 @@ window.CD.mentors = [
     contact: "osaas@nccu.edu.tw・02-2939-3091", link: "https://osaas.commerce.nccu.edu.tw/mentor"
   },
   {
-    id: "career-month", cat: "職涯中心", name: "政大徵才月",
-    org: "政大職涯中心", grad: "可", fintech: 2, status: "tbd",
-    when: "每年春季",
-    what: "企業說明會、職涯講座、徵才博覽會。",
+    id: "career-month", cat: "職涯中心", name: "政大徵才月 2027",
+    org: "政大職涯中心", grad: "可", fintech: 2,
+    regStart: "2027-03-02", regEnd: "2027-03-26", when: "企業說明會 3/2–3/26・徵才博覽會 3/19",
+    what: "約 60 場企業說明會，另有企業參訪、工作坊和系列講座。",
     link: "https://cd.nccu.edu.tw/career_month"
   },
   {
     id: "overseas-subsidy", cat: "職涯中心", name: "海外實習補助",
-    org: "政大職涯中心", grad: "待確認", fintech: 1,
+    org: "政大職涯中心", grad: "可", fintech: 1,
     regEnd: "2027-05-31", when: "每年 5/31 前申請・需連續實習 30 天以上",
-    what: "金額，以及碩士生能不能申請，頁面都沒寫。",
+    what: "在學學生取得海外機構實習資格就能申請，要附系所蓋章的申請表、實習計畫書和機構同意證明。金額頁面沒寫。",
     contact: "02-2939-3091 #63257", link: "https://cd.nccu.edu.tw/overseas_internship/scholarships"
   },
   {
@@ -117,18 +110,10 @@ window.CD.mentors = [
 
 // OSAAS 最新公告（每週更新時重抓 /news 前 2–3 頁，只留跟職涯、實習、說明會有關的；end 過了網站會自動隱藏）
 window.CD.osaasNews = [
-  { title: "花旗銀行 2027 暑期實習＆儲備主管計畫", kind: "徵才", end: "2026-11-27", link: "https://osaas.commerce.nccu.edu.tw/news/view/543" },
-  { title: "商學院 × P&G 寶僑家品 校園徵才說明會", kind: "說明會", end: "2026-11-23", link: "https://osaas.commerce.nccu.edu.tw/news/view/546" },
-  { title: "2027 法藍瓷年度 CSR 專案實習生", kind: "徵才", end: "2026-11-19", link: "https://osaas.commerce.nccu.edu.tw/news/view/545" },
-  { title: "2027 貝萊德人才培育實習計畫", kind: "徵才", end: "2026-11-13", link: "https://osaas.commerce.nccu.edu.tw/news/view/537" },
-  { title: "商學院 × 裕隆集團新鑫公司 校園徵才說明會", kind: "說明會", end: "2026-11-12", link: "https://osaas.commerce.nccu.edu.tw/news/view/541" },
-  { title: "商學院 × 遠東新世紀 校園說明會", kind: "說明會", end: "2026-11-11", link: "https://osaas.commerce.nccu.edu.tw/news/view/540" },
-  { title: "2027 星展儲備幹部計畫", kind: "徵才", end: "2026-11-08", link: "https://osaas.commerce.nccu.edu.tw/news/view/548" },
-  { title: "2027 安永旺季實習", kind: "徵才", end: "2026-11-08", link: "https://osaas.commerce.nccu.edu.tw/news/view/542" },
-  { title: "資誠 2027 旺季工讀生招募", kind: "徵才", end: "2026-11-06", link: "https://osaas.commerce.nccu.edu.tw/news/view/547" },
-  { title: "2027 GU 全球儲備菁英計畫", kind: "徵才", end: "2026-11-30", link: "https://osaas.commerce.nccu.edu.tw/news/view/539" },
-  { title: "中國信託 Rising Star 學期實習計畫", kind: "徵才", end: "2027-02-28", link: "https://osaas.commerce.nccu.edu.tw/news/view/523" },
-  { title: "星展儲備幹部實習計畫（學期實習制）", kind: "徵才", end: "2027-01-31", link: "https://osaas.commerce.nccu.edu.tw/news/view/522" }
+  { title: "溫世仁文教基金會 NXT Fresh 人才培育計畫 春季班（免費，碩博士可）", kind: "培訓", end: "2027-01-13", link: "https://osaas.commerce.nccu.edu.tw/news/view/570" },
+  { title: "廣達儲備幹部 MA 線上說明會（1/12、1/26）", kind: "說明會", end: "2027-01-26", link: "https://osaas.commerce.nccu.edu.tw/news/view/566" },
+  { title: "台積電 2027 Finance Intern 實習生（截止日未公布）", kind: "徵才", end: "", link: "https://osaas.commerce.nccu.edu.tw/news/view/567" },
+  { title: "施羅德投資 多元資產團隊 半年期實習（截止日未公布）", kind: "徵才", end: "", link: "https://osaas.commerce.nccu.edu.tw/news/view/562" }
 ];
 
 // 學分／專長學程：只放碩士生（科智所，屬商學院）能申請的；ineligible 是查過只收學士班的，unchecked 是還沒查資格的
@@ -145,7 +130,7 @@ window.CD.programs = [
   {
     id: "p-scm", name: "供應鏈管理專長學程（碩士班）", org: "商學院", school: "商學院",
     credits: "9 學分（五門選三）", grad: "可（全校碩一、碩二）", fit: 3, status: "tbd",
-    when: "115 學年報名已在 6/29 截止，可以問 115-2 能不能補申請",
+    when: "115 學年報名已在 2026/12/31 截止；可以寫信問能不能補件，或等 116 學年",
     what: "課程有作業管理、策略性生產與作業管理、供應鏈整合、供應鏈管理實務、供應鏈管理，五門選三。",
     perks: "學程生可申請大聯大獎學金 10 萬元，附大聯大控股實習；每年第二學期公告，大學部、碩士班各 1 名。",
     contact: "scm@nccu.edu.tw", link: "https://commerce.nccu.edu.tw/zh_tw/feature/feature6/DProgram2"
@@ -160,14 +145,14 @@ window.CD.programs = [
   {
     id: "p-marketing", name: "行銷學程（碩士班）", org: "企管系", school: "商學院",
     credits: "18 學分（必修行銷管理、消費者行為、行銷研究）", grad: "可（各系所碩士班）", fit: 2, status: "tbd",
-    when: "每學期初受理，最快 115-2（2027 年 2 月）",
+    when: "每學期初公告受理，115-2 的公告還沒出來（約 2027 年 2 月）",
     what: "選修有數位與社群媒體行銷、大數據品牌行銷、Google 數位行銷，廣告背景最好上手。結業要學分平均 80 分以上，還要參加 5 場行銷演講。",
     link: "https://ba.nccu.edu.tw/zh_tw/Programs/Programs102/SCMPROG108"
   },
   {
     id: "p-ccis", name: "創新與創造力學分學程", org: "創新與創造力研究中心", school: "其他學院",
     credits: "15 學分（必修「X 創業家」）", grad: "可（學士班、碩士班，不分院系）", fit: 2, status: "tbd",
-    when: "每年 10 月招生；115 學年的招生公告還沒找到，可能剛截止",
+    when: "每年 10 月招生，下一次約 2027 年 10 月",
     what: "每學年約收 40 人；群修「跨界專題–X 計畫」或「新媒體與創業」擇一。",
     contact: "ccis@nccu.edu.tw・02-2939-3091 #65771", link: "https://ccis.nccu.edu.tw/PageDoc?fid=13582"
   }
@@ -175,11 +160,11 @@ window.CD.programs = [
 window.CD.programsIneligible = [
   { name: "創新創業學程", org: "商院創新創業辦公室", link: "https://oie.nccu.edu.tw/program/about" },
   { name: "營運與供應鏈管理學程", org: "企管系", link: "https://ba.nccu.edu.tw/zh_tw/programs/Programs105" },
-  { name: "巨量資料分析學程", org: "統計系", link: "https://stat.nccu.edu.tw/zh_tw/Program/BigData/programmethod2" }
+  { name: "巨量資料分析學程", org: "統計系", link: "https://stat.nccu.edu.tw/zh_tw/Program/BigData/programmethod2" },
+  { name: "CFA 核心學程", org: "財管系", link: "https://finance.nccu.edu.tw/zh_tw/Curriculum/admission_06" }
 ];
 window.CD.programsUnchecked = [
   { name: "商業分析微學程", org: "國貿系", link: "https://ib.nccu.edu.tw/zh_tw/Programs/Microprogram/BusinessAnalysis" },
-  { name: "CFA 核心學程", org: "商學院", link: "https://commerce.nccu.edu.tw/zh_tw/feature" },
   { name: "管理會計（CIMA）學程", org: "商學院", link: "https://commerce.nccu.edu.tw/zh_tw/feature" }
 ];
 window.CD.programsSource = "https://commerce.nccu.edu.tw/zh_tw/feature";
