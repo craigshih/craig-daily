@@ -47,6 +47,11 @@ jobs:
           pip install --quiet anthropic certifi
           python scripts/fetch_market.py
 
+      - name: 抓政大金融科技研究中心消息
+        if: github.event_name != 'push'
+        continue-on-error: true # 抓不到就沿用上一次的資料
+        run: python scripts/fetch_ftrc.py
+
       - name: 產生每日晨報
         if: github.event_name != 'push'
         env:
@@ -59,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/market.js data/brief.js
+          git add data/market.js data/brief.js data/ftrc.js
           git diff --cached --quiet || (git commit -m "每日晨報與市場洞察 $(TZ=Asia/Taipei date +%F)" && git pull --rebase -q && git push)
 
       - uses: actions/configure-pages@v5

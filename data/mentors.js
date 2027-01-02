@@ -37,11 +37,18 @@ window.CD.mentors = [
     contact: "02-2939-3091 #63297／#63257", link: "https://cd.nccu.edu.tw/ai_course_internship"
   },
   {
+    id: "sinopac-2027", cat: "校外", name: "2027 第六屆永豐金控商業競賽",
+    org: "永豐金控・政大金融科技研究中心", grad: "可", fintech: 3,
+    regEnd: "2027-03-03", when: "3/31 公告決賽 8 隊・4–5 月工作坊與決賽・3–5 人一隊",
+    what: "分析永豐的數位金融產品，提出新的服務、商業模式或行銷方案，交 10 頁以內的企劃書。可跨校系組隊，在職專班不能參加；報名後不能換人。冠軍 10 萬元，並有永豐實習資格。",
+    contact: "ftrc@nccu.edu.tw・02-2939-3091 #65105／#65390", link: "https://www.ftrc.nccu.edu.tw/news/display/29"
+  },
+  {
     id: "ctbc-8schools", cat: "校內其他", name: "中信 × 八校聯盟 金融科技趨勢與創新課程",
     org: "政大金融科技研究中心・中信金控", grad: "待確認", fintech: 3, status: "tbd",
-    when: "2026 年是春季學期開課・115-2 是否開課待確認",
-    what: "中信會指派企業導師，還有提案競賽；表現好的學生有機會到中信實習。",
-    contact: "政大金融科技研究中心", link: "https://www.businesstoday.com.tw/article/category/183017/post/202603190038/", verify: true
+    when: "已連續五年合作・115-2 是否開課待確認",
+    what: "中信會指派企業導師，期末有創新提案競賽（上一屆 238 人、37 組，首獎 5 萬元，由政大團隊拿下）；另有實習名額與創新參訪營。",
+    contact: "政大金融科技研究中心", link: "https://www.ftrc.nccu.edu.tw/news/display/24"
   },
   {
     id: "taipei-youth", cat: "校外", name: "臺北青年職涯諮詢＋職涯進修補助",
@@ -129,9 +136,11 @@ window.CD.osaasNews = [
 window.CD.programs = [
   {
     id: "p-fintech", name: "金融科技專長學程", org: "商學院・金融科技研究中心", school: "商學院",
-    credits: "21 學分（舊報導，待確認）", grad: "可", fit: 3, status: "tbd",
-    when: "115-2 申請時程待確認", what: "跨資訊、資管、財管、金融、統計等系所開課，會結合業界提供實習機會。",
-    link: "https://stat.nccu.edu.tw/uploads/asset/data/66ada370311fc8225895c7fe/6-3%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E5%B0%88%E9%95%B7%E5%AD%B8%E7%A8%8B.pdf", verify: true
+    credits: "15 學分（最新細則；115-2 公告仍寫 21）", grad: "可（大二以上與碩士生）", fit: 3, status: "tbd",
+    when: "115-2 已在 2026/12/20 截止，2027 年 1 月公布錄取；每年 6 月、11 月公告申請",
+    what: "科智所等九個系所一起開課，會結合業界提供實習機會。審查看修課、金融競賽、活動參與和實習經驗，不只看成績；每學年最多收 150 名。",
+    contact: "黃助理 02-2939-3091 #65504",
+    link: "https://www.ftrc.nccu.edu.tw/fintech/display/1"
   },
   {
     id: "p-scm", name: "供應鏈管理專長學程（碩士班）", org: "商學院", school: "商學院",

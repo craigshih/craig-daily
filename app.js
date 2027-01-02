@@ -631,6 +631,16 @@
     const line = (title, list) => list && list.length ? `<p><b>${title}</b>${list.map((x) => ext(x.link, `${esc(x.name)}<small>${esc(x.org)}</small>`)).join("")}</p>` : "";
     $("#programs-other").innerHTML = line("只收學士班，不符合", CD.programsIneligible) + line("資格還沒查", CD.programsUnchecked);
 
+    const ftrc = CD.ftrcNews || [], ftrcUrl = "https://www.ftrc.nccu.edu.tw/";
+    $("#ftrc-head").hidden = !ftrc.length;
+    $("#ftrc-meta").innerHTML = ftrc.length ? `每天自動更新・最近更新 ${esc(CD.ftrcUpdated || "")}・完整公告見 ${ext(ftrcUrl + "news", "中心網站")}` : "";
+    $("#ftrc-list").innerHTML = ftrc.map((n) => `<a class="osaas-item" href="${esc(n.link)}" target="_blank" rel="noopener">
+        <span class="tag ${n.cat === "學生專區" ? "hot" : "alt"}">${esc(n.cat)}</span>
+        <span class="osaas-title">${esc(n.title)}</span>
+        <span class="osaas-end">${esc(n.date.replace(/-/g, "/"))}</span>
+      </a>`).join("");
+    $("#ftrc-links").innerHTML = `<p><b>常用頁面</b>${[["fintech/display/1", "金融科技專長學程"], ["training", "在職教育訓練"], ["powerhouse", "實驗室"], ["event", "活動實錄"]].map(([p, t]) => ext(ftrcUrl + p, t)).join("")}</p>`;
+
     const news = (CD.osaasNews || []).filter((n) => !n.end || n.end >= todayISO).sort((a, b) => (a.end || "9999").localeCompare(b.end || "9999"));
     $("#osaas-head").hidden = !news.length;
     $("#osaas-list").innerHTML = news.map((n) => {
